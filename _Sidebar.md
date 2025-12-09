@@ -3,6 +3,9 @@
         <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0"> 그라운드 룰</a> </li>
     </ul>
 
+<ul>
+        <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/%ED%8C%80-%EC%BA%94%EB%B2%84%EC%8A%A4">팀 캔버스</a> </li>
+    </ul>
 <h1> 📂 회의록 </h1>
     <details>
 
