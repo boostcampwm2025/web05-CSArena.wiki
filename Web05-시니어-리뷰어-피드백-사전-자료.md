@@ -38,7 +38,7 @@ MVP에선 사용자가 "매칭 한 싸이클을 사용할 수 있는가"에 집�
 
 #### 사용자 스토리
 
-<img width="1030" height="634" alt="image" src="https://github.com/user-attachments/assets/dd4a6347-3b70-421a-a107-23110e63513b" />
+<img width="1030" height="600" alt="image" src="https://github.com/user-attachments/assets/dd4a6347-3b70-421a-a107-23110e63513b" />
 
 ### 2-2) 각 기능의 목적 및 도입 이유
 
@@ -72,7 +72,7 @@ MVP에선 사용자가 "매칭 한 싸이클을 사용할 수 있는가"에 집�
 
 #### UI 플로우
 
-<img width="1484" height="717" alt="image" src="https://github.com/user-attachments/assets/c88e17ef-b19c-4cc4-bda0-5b32a6828292" />
+<img width="1484" height="650" alt="image" src="https://github.com/user-attachments/assets/c88e17ef-b19c-4cc4-bda0-5b32a6828292" />
 
 - 사용자는 메인 화면에서 "빠른 매칭" 버튼을 통해 매칭을 시작할 수 있습니다.
 - 사용가가 매칭됬을 경우 하나의 대전(한 판)이 시작되며, 하나의 대전에는 여러 라운드가 존재하고 각 라운드마다 AI로 생성한 CS 퀴즈가 제공됩니다.
