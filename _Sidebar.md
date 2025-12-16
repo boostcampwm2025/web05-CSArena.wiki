@@ -9,4 +9,6 @@
 <ul>
         <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D%ED%91%9C">주간 계획표</a> </li>
     </ul>
-<h1> 📂 회의록 </h1>
+<h1> 📂 의사결정 </h1>
+<ul>
+        <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D%ED%91%9C">주간 계획표</a> </li>
