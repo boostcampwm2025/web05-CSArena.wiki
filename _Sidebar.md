@@ -11,4 +11,4 @@
     </ul>
 <h1> 📂 의사결정 </h1>
 <ul>
-        <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/MVP-%EA%B8%B0%EC%88%A0-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95">MVP 기술 의사결정</a> </li>
+        <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/MVP-%EA%B8%B0%EC%88%A0-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95">MVP기술 의사결정</a> </li>
