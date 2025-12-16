@@ -9,6 +9,6 @@
 <ul>
         <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D%ED%91%9C">주간 계획표</a> </li>
     </ul>
-<h1> 📂 의사결정 </h1>
+<h1> 📂 MVP </h1>
 <ul>
         <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/MVP-%EA%B8%B0%EC%88%A0-%EC%9D%98%EC%82%AC-%EA%B2%B0%EC%A0%95">MVP기술 의사결정</a> </li>
