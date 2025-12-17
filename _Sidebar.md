@@ -24,5 +24,5 @@
 
 <h1> 🎯 회의록 </h1>
 <ul>
-
+  <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A8%EC%9D%8C">회의록 목록</a></li>
 </ul>
