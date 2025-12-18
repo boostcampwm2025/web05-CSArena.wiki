@@ -26,16 +26,20 @@
   <summary><h1>🎯 회의록</h1></summary>
 
   <ul>
+<li>
+      <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/12-8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98%EB%A1%9D">1일차 회의록
+      </a>
+    </li>
     <li>
-      <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-9-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EB%B0%8F-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D">1일차 회의록
+      <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-9-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EB%B0%8F-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D">2일차 회의록
       </a>
     </li>
 <li>
-      <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-10--%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%A7%80%EC%8B%9D-%EB%B0%B0%ED%8B%80-%EC%84%9C%EB%B9%84%EC%8A%A4-(%EA%B8%B0%ED%9A%8D-%C2%B7-%EA%B8%B0%EC%88%A0)">2일차 회의록
+      <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-10--%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%A7%80%EC%8B%9D-%EB%B0%B0%ED%8B%80-%EC%84%9C%EB%B9%84%EC%8A%A4-(%EA%B8%B0%ED%9A%8D-%C2%B7-%EA%B8%B0%EC%88%A0)">3일차 회의록
       </a>
     </li>
 <li>
-      <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-11-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%A7%80%EC%8B%9D-%EB%B0%B0%ED%8B%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B5%9C%EC%A2%85-%EC%84%A0%EC%A0%95">3일차 회의록
+      <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-11-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%A7%80%EC%8B%9D-%EB%B0%B0%ED%8B%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B5%9C%EC%A2%85-%EC%84%A0%EC%A0%95">4일차 회의록
       </a>
     </li>
 <li>
