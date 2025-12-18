@@ -72,7 +72,7 @@ MVP에선 사용자가 "매칭 한 싸이클을 사용할 수 있는가"에 집�
 
 #### UI 플로우
 
-<img width="1245" height="411" alt="image" src="https://github.com/user-attachments/assets/a30177a7-4755-498a-88c6-791d301360d2" />
+<img width="1245" height="391" alt="image" src="https://github.com/user-attachments/assets/a30177a7-4755-498a-88c6-791d301360d2" />
 
 - 사용자는 메인 화면에서 "빠른 매칭" 버튼을 통해 매칭을 시작할 수 있습니다.
 - 사용가가 매칭됬을 경우 하나의 대전(한 판)이 시작되며, 하나의 대전에는 여러 라운드가 존재하고 각 라운드마다 AI로 생성한 CS 퀴즈가 제공됩니다.
