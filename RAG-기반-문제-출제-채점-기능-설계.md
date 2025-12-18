@@ -14,8 +14,7 @@ CS 지식 기반 문제를 자동으로 출제하는 방법은 크게 세 가지
 
 CS Battle 프로젝트에서는 **RAG 방식**을 선택했다.
 
-<img width="686" height="810" alt="image" src="https://github.com/user-attachments/assets/96461930-52f9-470d-9a2a-92ddce723f98" />
-
+<img width="457" height="540" alt="image" src="https://github.com/user-attachments/assets/69b22de6-0497-49ef-84f5-5448b5431020" />
 
 ### 1. 구현 효율성
 
