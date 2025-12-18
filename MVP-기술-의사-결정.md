@@ -1,15 +1,16 @@
-## 🏗️ MVP 기술 스택 및 의사결정 로그
-작성일: 202X.XX.XX 작성자: 백엔드 팀 목표: CS 지식 배틀 서비스의 MVP 개발을 위한 핵심 기술 스택 확정 및 선정 근거 기록
+# 🏗️ MVP 기술 스택 및 의사결정 로그
+- 목표: CS 지식 배틀 서비스의 MVP 개발을 위한 핵심 기술 스택 확정 및 선정 근거 기록
 
-### 📌 1. Core Framework
+## 📌 1. Core Framework
 구분 | 기술 스택 | 비고
 -- | -- | --
 Backend | NestJS | Node.js 기반 프레임워크 표준
 Frontend | React | SPA 라이브러리 표준
 
 
-### 2. 상세 기술 의사결정 (Detailed Decisions)
-📡 1. 실시간 통신 (1:1 매칭 및 게임 진행)
+## 2. 상세 기술 의사결정 (Detailed Decisions)
+
+### 📡 1. 실시간 통신 (1:1 매칭 및 게임 진행)
 결정: WebSocket (Socket.io)
 
 [고려 선택지]
@@ -31,7 +32,7 @@ Polling: 일정 주기로 서버에 요청
 구현 용이성: NestJS Gateways와 Socket.io를 활용하면 구현 난이도가 예상보다 높지 않음.
 
 
-🤖 2. AI 모델 (채점 및 문제 생성)
+### 🤖 2. AI 모델 (채점 및 문제 생성)
 결정: Naver Clova X (HyperCLOVA X)
 
 [의사결정 근거]
@@ -42,7 +43,7 @@ Polling: 일정 주기로 서버에 요청
 
 전략: 우선 무료 크레딧이 있는 Clova 모델로 개발하되, 채점 정확도나 응답 속도에 불만이 생길 경우 다른 모델 도입을 고려.
 
-💾 3.데이터베이스 (Database)
+### 💾 3.데이터베이스 (Database)
 결정: PostgreSQL
 
 [고려 선택지]
@@ -57,7 +58,7 @@ RAG 확장성 고려: 추후 문제 생성 시 RAG(검색 증강 생성) 도입�
 
 단일 DB 관리: PostgreSQL은 pgvector 확장을 통해 RDB와 Vector DB 기능을 하나의 인스턴스에서 처리할 수 있음. 별도의 벡터 DB(Pinecone 등)를 구축하지 않아도 되어 MVP 및 초기 운영 관리에 효율적임.
 
-🎨 4. CSS 및 UI 라이브러리
+### 🎨 4. CSS 및 UI 라이브러리
 결정: Tailwind CSS + shadcn/ui
 
 [의사결정 근거]
