@@ -481,7 +481,7 @@ flowchart TD
 
 **실행 화면**
 
-<img width="1621" height="958" alt="image" src="https://github.com/user-attachments/assets/bd01e5cb-7b67-4b1b-92bc-6d93734465a2" />
+![image3](https://github.com/user-attachments/assets/bd01e5cb-7b67-4b1b-92bc-6d93734465a2)
 
 **채점 결과 분석**
 
