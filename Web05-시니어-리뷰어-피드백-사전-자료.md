@@ -75,7 +75,7 @@ CS지식은 단기간에 실력 향상을 체감하기 어려워 학습자가 �
 
 #### 핵심 기능
 
-<img width="1515" height="321" alt="image" src="https://github.com/user-attachments/assets/048cffc4-b7c1-491c-a025-40ef94969653" />
+<img width="1515" height="221" alt="image" src="https://github.com/user-attachments/assets/048cffc4-b7c1-491c-a025-40ef94969653" />
 
 - RAG로 관련 문서 청크를 검색하고, 해당 컨텍스트로 문제/모범답안/해설을 생성
 - 채점 시 모범답안 뿐만 아니라 채점 기준, 피드백을 함께 구조화하여 반환
