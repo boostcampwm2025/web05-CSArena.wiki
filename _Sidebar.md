@@ -7,6 +7,11 @@
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/Issue,-PR-%EA%B7%9C%EC%B9%99">Issue, PR 규칙</a> </li>
 </ul>
 
+<h1> ERD </h1>
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/ERD"></li>
+</ul>
+
 <h1> 📂 MVP </h1>
 <ul>
   <li>
