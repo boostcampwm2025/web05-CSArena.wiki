@@ -10,7 +10,7 @@
 <h1> ERD </h1>
 <ul>
   <li>
-    <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/ERD"></a>
+    <a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/ERD">ERD</a>
   </li>
 </ul>
 
