@@ -90,7 +90,7 @@ RoundProvider는 4개의 Context로 상태를 분리하여 제공.
 <br />
 
 <details>
-  <summary><b>v.0 변경사항</b></summary>
+  <summary><b>v.0.0 변경사항</b></summary>
   <div>
     <ul>
       <li>FE 컴포넌트의 전체 구조 이미지 및 트리 구조 추가</li>
