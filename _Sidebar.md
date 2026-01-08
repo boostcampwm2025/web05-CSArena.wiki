@@ -33,7 +33,7 @@
 <h1> 💭 주간 회고 </h1>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(12-12)">1주차 회고록</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/2%EC%A3%BC%EC%B0%A8-(12-19)">2주차 회고록</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(12-19)">2주차 회고록</a></li>
 </ul>
 
 <details>
