@@ -86,6 +86,9 @@ RoundProvider는 4개의 Context로 상태를 분리하여 제공.
 - `opponentAnswer: string, opponentDelta: number, opponentTotal: number, opponentIsCorrect: boolean`: 상대방의 라운드 결과
 - `bestAnswer: string, explanation: string`: 이번 라운드의 모범 답안 및 해설
 
+<br />
+<br />
+
 <details>
   <summary><b>v.0 변경사항</b></summary>
   <div>
