@@ -90,7 +90,7 @@ BE는 `roundIndex`를 증가시키며 라운드를 순차 진행. (loop: `roundI
 <br />
 
 <details>
-  <summary><b>v.0 변경사항</b></summary>
+  <summary><b>v.0.0 변경사항</b></summary>
   <div>
     <ul>
       <li>1:1 매칭 기능 시퀀스 플로우 차트 추가</li>
