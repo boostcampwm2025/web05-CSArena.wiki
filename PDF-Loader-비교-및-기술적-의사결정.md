@@ -1,5 +1,3 @@
-# PDF Loader 비교 및 기술적 의사결정 정리
-
 ## 배경
 
 교재 기반 RAG(Retrieval-Augmented Generation)를 구성하는 과정에서 핵심 과제는 "얼마나 잘 구조화된 단위로 청킹할 수 있는가"였다.
