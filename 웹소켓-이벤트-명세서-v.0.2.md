@@ -10,7 +10,7 @@
 
 ### ✅ ack res payload
 ```
-{ "ok": true; "sessionId": string; } | { "ok": false; "error": string; }
+{ ok: true; sessionId: string; } | { ok: false; error: string; }
 ```
 
 ## 2️⃣ `match:dequeue` (C→ S, ack)
@@ -32,7 +32,7 @@
 ### ✅ payload
 ```
 {
-  "opponent": { "nickname": string, "tier": string, "expPoint": number };
+  opponent: { nickname: string; tier: string; expPoint: number; };
 }
 ```
 
@@ -44,9 +44,10 @@
 ### ✅ payload
 ```
 {
-  "durationSec": number,
-  "roundIndex": number,
-  "totalRounds": number,
+  startedAt: number;
+  durationSec: number;
+  roundIndex: number;
+  totalRounds: number;
 }
 ```
 
@@ -56,12 +57,15 @@
 ### ✅ payload
 ```
 {
-  "durationSec": number,
-  "question": {
-    "category": string[], // string[0]: 대주제 string[1]: 소주제
-    "difficulty": string,
-    "type": string, // multiple, short, essay
-    "content": { question: string; option: string[] } | { question: string; }
+  startedAt: number;
+  durationSec: number;
+  question: {
+    category: string[], // string[0]: 대주제 string[1]: 소주제
+    difficulty: string,
+    content: 
+      | { type: 'multiple'; question: string; option: string[] }
+      | { type: 'short'; question: string; }
+      | { type: 'essay'; question: string; };
   }
 }
 ```
@@ -72,15 +76,16 @@
 ### ✅ payload
 ```
 {
-  "durationSec": number,
-  "results": {
-    "my": { "submitted": string, "delta": number, "total": number, "correct": boolean },
-    "opponent": { "submitted": string, "delta": number, "total": number, "correct": boolean }
-  },
-  "solution": {
-    "bestAnswer": string,
-    "explanation": string,
-  }
+  startedAt: number;
+  durationSec: number;
+  results: {
+    my: { submitted: string, delta: number, total: number, correct: boolean },
+    opponent: { submitted: string, delta: number, total: number, correct: boolean }
+  };
+  solution: {
+    bestAnswer: string;
+    explanation: string;
+  };
 }
 ```
 
@@ -90,7 +95,7 @@
 ### ✅ payload
 ```
 {
-  "remainedSec": number,
+  remainedSec: number;
 }
 ```
 
@@ -99,12 +104,12 @@
 
 ### ✅ req payload
 ```
-{ "answer": string }
+{ answer: string; }
 ```
 
 ### ✅ ack res payload
 ```
-{ "ok": true } | { "ok": false; "error": string }
+{ ok: true; } | { ok: false; error: string; }
 ```
 
 ## 6️⃣ `opponent:submitted` (S→C)
@@ -123,13 +128,24 @@
 ### ✅ payload
 ```
 {
-  "isWin": boolean,
-  "finalScores": { "my": number, "opponent": number},
+  isWin: boolean;
+  finalScores: { my: number; opponent: number; };
 }
 ```
 
 <br />
 <br />
+
+<details>
+  <summary><b>v.0.2 변경사항</b></summary>
+  <div>
+    <ul>
+      <li>`round:ready`, `round:start`, `round:end` 이벤트의 payload에 `startedAt` 속성 추가</li>
+      <li>`round:start` 이벤트의 payload에 `question` 내 `content` 속성을 문제의 각 타입에 맞는 속성을 갖도록 타입 수정</li>
+      <li>Payload 컨벤션 수정: 큰 따음표(") 제거 및 각 속성 구분자를 쉼표(,)에서 세미콜론(;)으로 변경</li>
+    </ul>
+  </div>
+</details>
 
 <details>
   <summary><b>v.0.1 변경사항</b></summary>
