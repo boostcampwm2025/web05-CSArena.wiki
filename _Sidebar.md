@@ -14,6 +14,7 @@
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/PostgreSQL%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">PostgreSQL 선택 이유</li>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">TypeORM 선택 이유</li>
 <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">WebSocket 선택 이유</li>
+<li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/ETL-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84-%EB%8B%A8%EA%B3%84">ETL 파이프라인 구현 단계</li>
 </ul>
 
 <h1> 📂 MVP </h1>
