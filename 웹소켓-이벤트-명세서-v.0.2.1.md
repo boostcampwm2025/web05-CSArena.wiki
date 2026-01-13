@@ -61,7 +61,7 @@
   durationSec: number;
   question: {
     category: string[], // string[0]: 대주제 string[1]: 소주제
-    difficulty: string,
+    difficulty: 'Easy' | 'Medium' | 'Hard',
     content: 
       | { type: 'multiple'; question: string; option: string[] }
       | { type: 'short'; question: string; }
@@ -135,6 +135,16 @@
 
 <br />
 <br />
+
+
+<details>
+  <summary><b>v.0.2.1 변경사항</b></summary>
+  <div>
+    <ul>
+      <li>문제 난이도 변수 `difficulty`의 타입을 `string`에서 `'Easy' | 'Medium' | 'Hard'`로 변경</li>
+    </ul>
+  </div>
+</details>
 
 <details>
   <summary><b>v.0.2 변경사항</b></summary>
