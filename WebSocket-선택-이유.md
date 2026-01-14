@@ -128,7 +128,6 @@ SSE는 1번만 지원하므로, 2번은 별도 HTTP 요청 필요
 | **양방향 통신** | ⚠️ 별도 요청 필요 | ⚠️ 별도 요청 필요 | ❌ 불가 | ✅ 완전 지원 |
 | **서버 부하** | ❌ 매우 높음 | ⚠️ 보통 | ✅ 낮음 | ✅ 매우 낮음 |
 | **네트워크 효율** | ❌ 낮음 | ⚠️ 보통 | ✅ 높음 | ✅ 매우 높음 |
-| **지연시간** | ❌ 높음 (100ms~) | ⚠️ 보통 (50ms~) | ✅ 낮음 (~10ms) | ✅ 매우 낮음 (~5ms) |
 | **구현 복잡도** | ✅ 낮음 | ⚠️ 보통 | ✅ 낮음 | ⚠️ 보통 (Socket.IO 사용 시 ✅) |
 | **타이머 동기화** | ❌ 불가 | ❌ 어려움 | ⚠️ 가능 (클라이언트 보정) | ✅ 용이 |
 | **게임 상태 관리** | ❌ 어려움 | ❌ 어려움 | ⚠️ 가능 | ✅ 용이 |
@@ -265,29 +264,9 @@ export class MatchGateway implements OnGatewayConnection, OnGatewayDisconnect {
 
 모든 시나리오에서 WebSocket은 추가 인프라 없이 기능 확장이 가능합니다.
 
-## 5. 성능 비교 (시뮬레이션)
+## 5. 위험 요소 및 완화 방안
 
-### 시나리오: 100명의 동시 게임 (50개 방)
-
-**HTTP Polling (1초 주기)**
-- 요청 수: 100 req/s
-- 데이터 전송량: ~50 KB/s (헤더 포함)
-- 서버 CPU: 중간 사용량
-- 평균 지연: 500ms
-- 타이머 정밀도: ±500ms
-
-**WebSocket**
-- 초기 연결: 100 connections
-- 데이터 전송량: ~5 KB/s (헤더 최소화)
-- 서버 CPU: 낮은 사용량
-- 평균 지연: 10ms 이하
-- 타이머 정밀도: ±10ms
-
-**결과**: WebSocket은 Polling 대비 **10배 낮은 대역폭**, **50배 낮은 지연시간**
-
-## 6. 위험 요소 및 완화 방안
-
-### 6.1 연결 끊김 처리
+### 5.1 연결 끊김 처리
 
 **위험**: 네트워크 불안정으로 연결 끊김
 
@@ -296,7 +275,7 @@ export class MatchGateway implements OnGatewayConnection, OnGatewayDisconnect {
 - 클라이언트 측 재연결 로직 구현
 - 서버 측 세션 복원 메커니즘 (match-session-manager.ts)
 
-### 6.2 확장성 (동시 접속자 증가)
+### 5.2 확장성 (동시 접속자 증가)
 
 **위험**: 대규모 트래픽 시 단일 서버 한계
 
@@ -305,7 +284,7 @@ export class MatchGateway implements OnGatewayConnection, OnGatewayDisconnect {
 - Load Balancer의 Sticky Session 설정
 - 서버리스 WebSocket (AWS API Gateway, Socket.IO on Redis)
 
-### 6.3 디버깅 복잡도
+### 5.3 디버깅 복잡도
 
 **위험**: HTTP보다 디버깅 어려움
 
@@ -314,7 +293,7 @@ export class MatchGateway implements OnGatewayConnection, OnGatewayDisconnect {
 - 상세한 로깅 (연결, 메시지, 에러)
 - 개발 환경에서 메시지 덤프 기능
 
-## 7. 결론
+## 6. 결론
 
 **WebSocket 선택 이유 요약**
 
