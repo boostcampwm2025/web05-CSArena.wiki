@@ -44,7 +44,6 @@
 ### ✅ payload
 ```
 {
-  startedAt: number;
   durationSec: number;
   roundIndex: number;
   totalRounds: number;
@@ -57,15 +56,14 @@
 ### ✅ payload
 ```
 {
-  startedAt: number;
   durationSec: number;
   question: {
     category: string[], // string[0]: 대주제 string[1]: 소주제
     difficulty: 'Easy' | 'Medium' | 'Hard',
     content: 
-      | { type: 'multiple'; question: string; option: string[] }
-      | { type: 'short'; question: string; }
-      | { type: 'essay'; question: string; };
+      | { type: 'multiple'; question: string; option: string[]; point: number; }
+      | { type: 'short'; question: string; point: number; }
+      | { type: 'essay'; question: string; point: number; };
   }
 }
 ```
@@ -76,7 +74,6 @@
 ### ✅ payload
 ```
 {
-  startedAt: number;
   durationSec: number;
   results: {
     my: { submitted: string, delta: number, total: number, correct: boolean },
@@ -136,6 +133,15 @@
 <br />
 <br />
 
+<details>
+  <summary><b>v.0.2.2 변경사항</b></summary>
+  <div>
+    <ul>
+      <li>라운드 관련 이벤트(`round:ready`, `round:start`, `round:end`)의 payload에 `startedAt` 제거</li>
+      <li>`round:start` 이벤트 payload에 각 문제에 대한 배점 속성 `point` 추가</li>
+    </ul>
+  </div>
+</details>
 
 <details>
   <summary><b>v.0.2.1 변경사항</b></summary>
