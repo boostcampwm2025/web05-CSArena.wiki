@@ -10,7 +10,7 @@
 <h1> 💻 기술 문서 </h1>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/ERD">ERD</a></li>
-  <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.2.1">웹소켓 이벤트 명세서</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.2.2">웹소켓 이벤트 명세서</a></li>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/PostgreSQL%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">PostgreSQL 선택 이유</li>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">TypeORM 선택 이유</li>
 <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">WebSocket 선택 이유</li>
