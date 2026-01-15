@@ -1,3 +1,7 @@
+
+<img width="1129" height="151" alt="image" src="https://github.com/user-attachments/assets/c3f4c5a1-94ed-4dcf-8bfd-ff2af1ed039f" />
+
+
 ## 1단계: 자료 선정
 
 RAG 시스템을 구축하려면 당연히 데이터가 필요하다. 문제는 "어떤 데이터를 쓸 것인가?"였다.
