@@ -15,6 +15,7 @@
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">TypeORM 선택 이유</li>
 <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">WebSocket 선택 이유</li>
 <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/ETL-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84-%EB%8B%A8%EA%B3%84">ETL 파이프라인 구현 단계</li>
+<li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/RAG-%EB%9F%B0%ED%83%80%EC%9E%84-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">RAG 런타임 파이프라인</li>
 <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%83%80%EC%9D%B4%EB%A8%B8-%EB%8F%99%EA%B8%B0%ED%99%94-:-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95-%EA%B3%BC%EC%A0%95">실시간 타이머 동기화 : 의사결정 과정</li>
 
 </ul>
