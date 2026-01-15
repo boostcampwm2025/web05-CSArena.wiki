@@ -1,6 +1,6 @@
-![이미지](https://github.com/user-attachments/assets/afa54be3-d7b0-4e69-aa9f-967446b22281)
-
 ## RAG 시스템: 문제 생성 및 평가 (Runtime Pipeline)
+
+![이미지](https://github.com/user-attachments/assets/afa54be3-d7b0-4e69-aa9f-967446b22281)
 
 ### 1단계: 문제 생성 스케줄러
 
