@@ -26,7 +26,7 @@
 
 <h1> 🎨 프론트엔드 </h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/[FE]-React-Component-%EA%B5%AC%EC%A1%B0-v.0.0">[FE] React Component 구조</a></li>
+  <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BFE%5D-React-Component-%EA%B5%AC%EC%A1%B0-v.0.0">[FE] React Component 구조</a></li>
   <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/[FE]-Tailwind-%ED%81%B4%EB%9E%98%EC%8A%A4">[FE] Tailwind 클래스</a></li>
   <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%8B%9C%ED%80%80%EC%8A%A4-%ED%94%8C%EB%A1%9C%EC%9A%B0-v.0.0">주요 기능 시퀀스 플로우</a></li>
 </ul>
