@@ -24,6 +24,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-15--%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%95%84%EB%A0%88%EB%82%98-MVP-%EB%B2%94%EC%9C%84-%EB%B0%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">25-12-15 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-16-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-%EC%B4%88%EA%B8%B0-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95">25-12-16 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-17-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-MVP-%ED%85%8C%EC%8A%A4%ED%81%AC-%EB%B6%84%EB%B0%B0-%EB%B0%8F-%EC%9E%84%EC%8B%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B2%B0%EC%A0%95">25-12-17 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26%E2%80%901%E2%80%907-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-7 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26-1-12-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-12 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26%E2%80%901%E2%80%9013-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-13 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26-1-14-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-14 회의록</a></li>
