@@ -30,14 +30,17 @@
   </ul>
 </details>
 
-<h1> 🛠️ 기술 선택 문서 </h1>
+<details>
+<summary><h1> 🛠️ 기술 선택 문서 </h1></summary>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/PostgreSQL%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">PostgreSQL 선택 이유</a></li>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">TypeORM 선택 이유</a></li>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">WebSocket 선택 이유</a></li>
 </ul>
+</details>
 
-<h1> 💻 기술 문서 </h1>
+<details>
+<summary><h1> 💻 기술 문서 </h1></summary>
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/ERD">ERD</a></li>
   <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.2.2">웹소켓 이벤트 명세서</a></li>
@@ -51,6 +54,7 @@
   <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BFE%5D-React-Component-%EA%B5%AC%EC%A1%B0-v.0.0">[FE] React Component 구조</a></li>
   <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%8B%9C%ED%80%80%EC%8A%A4-%ED%94%8C%EB%A1%9C%EC%9A%B0-v.0.0">주요 기능 시퀀스 플로우</a></li>
 </ul>
+</details>
 
 <h1> 📖 학습 </h1>
 <ul>
