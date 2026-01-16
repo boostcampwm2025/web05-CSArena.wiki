@@ -12,7 +12,7 @@
 <details>
   <summary><h1>🛠️ 기술 선택 문서</h1></summary>
   <ul>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PDF-Loader-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95">PDF Loader 비교 및 선택 이유</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PDF-Loader-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">PDF Loader 비교 및 선택 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PostgreSQL%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">PostgreSQL을 선택한 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0>TypeORM을 선택한 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">WebSocket을 선택한 이유</a></li>
