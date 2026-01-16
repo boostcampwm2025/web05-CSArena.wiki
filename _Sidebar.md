@@ -41,15 +41,15 @@
 <details>
   <summary><h1>🎯 회의록</h1></summary>
   <ul>
-    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/12-8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98%EB%A1%9D">12-8 정기 회의록</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-9-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EB%B0%8F-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D">25-12-9 회의록 - 아이디어 및 브레인스토밍</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-10--%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%A7%80%EC%8B%9D-%EB%B0%B0%ED%8B%80-%EC%84%9C%EB%B9%84%EC%8A%A4-(%EA%B8%B0%ED%9A%8D-%C2%B7-%EA%B8%B0%EC%88%A0)">25-12-10 회의록 - CS 지식 배틀 서비스</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-11-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%A7%80%EC%8B%9D-%EB%B0%B0%ED%8B%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B5%9C%EC%A2%85-%EC%84%A0%EC%A0%95">25-12-11 회의록 - CS 지식 배틀 서비스 최종 선정</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-15--%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%95%84%EB%A0%88%EB%82%98-MVP-%EB%B2%94%EC%9C%84-%EB%B0%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">25-12-15 회의록 - MVP 범위 및 기술 스택</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-16-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-%EC%B4%88%EA%B8%B0-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95">25-12-16 회의록 - 초기 환경 설정 및 기술적 의사결정</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-17-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-MVP-%ED%85%8C%EC%8A%A4%ED%81%AC-%EB%B6%84%EB%B0%B0-%EB%B0%8F-%EC%9E%84%EC%8B%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B2%B0%EC%A0%95">25-12-17 회의록 - MVP 테스크 분배 및 임시 디자인 결정</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/12-8-%EC%A0%95%EA%B8%B0-%ED%9A%8C%EC%9D%98%EB%A1%9D">25-12-8 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-9-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EB%B0%8F-%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D">25-12-9 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-10--%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%A7%80%EC%8B%9D-%EB%B0%B0%ED%8B%80-%EC%84%9C%EB%B9%84%EC%8A%A4-(%EA%B8%B0%ED%9A%8D-%C2%B7-%EA%B8%B0%EC%88%A0)">25-12-10 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-11-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%A7%80%EC%8B%9D-%EB%B0%B0%ED%8B%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B5%9C%EC%A2%85-%EC%84%A0%EC%A0%95">25-12-11 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-15--%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-CS-%EC%95%84%EB%A0%88%EB%82%98-MVP-%EB%B2%94%EC%9C%84-%EB%B0%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D">25-12-15 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-16-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-%EC%B4%88%EA%B8%B0-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95">25-12-16 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-boostcamp/wiki/25-12-17-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%94-MVP-%ED%85%8C%EC%8A%A4%ED%81%AC-%EB%B6%84%EB%B0%B0-%EB%B0%8F-%EC%9E%84%EC%8B%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B2%B0%EC%A0%95">25-12-17 회의록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26-1-12-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-12 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26%E2%80%901%E2%80%9013-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-13 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26-1-14-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-14 회의록</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26-1-12-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-12 회의록</a></li>
   </ul>
 </details>
