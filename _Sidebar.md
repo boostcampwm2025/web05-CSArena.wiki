@@ -53,11 +53,3 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26-1-12-%ED%9A%8C%EC%9D%98%EB%A1%9D">26-1-12 회의록</a></li>
   </ul>
 </details>
-
-<details>
-  <summary><h1>📋 데일리 스크럼</h1></summary>
-  <ul>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26%E2%80%9001%E2%80%9013-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">26-01-13 데일리 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/26-1-14-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">26-1-14 데일리 스크럼</a></li>
-  </ul>
-</details>
