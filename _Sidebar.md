@@ -33,6 +33,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-%EA%B3%A0%ED%92%88%EC%A7%88-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%A0%84%EC%B2%98%EB%A6%AC-%EA%B3%BC%EC%A0%95">고품질 데이터를 위한 전처리 과정</a></li>
 <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세서</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/OAuth">GitHub OAuth</a></li>
+<li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%8B%B1%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8">싱글플레이 다이어그램</a></li>
   </ul>
 </details>
 
