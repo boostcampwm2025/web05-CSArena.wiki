@@ -1,6 +1,14 @@
 # 문제은행 API 명세
 
-Base URL: `http://localhost:4000/api`
+**Base URL**: `http://localhost:4000/api`
+
+## 인증
+
+모든 문제은행 API는 JWT 인증 필수
+
+```
+Authorization: Bearer <ACCESS_TOKEN>
+```
 
 ---
 
@@ -11,44 +19,51 @@ GET /problem-bank
 ```
 
 ### Query Parameters
-| 파라미터 | 타입 | 설명 | 예시 |
-|---------|------|------|------|
-| categoryIds | number[] | 카테고리 필터 | `1` 또는 `1&categoryIds=2` |
-| difficulty | string | 난이도 (`easy`, `medium`, `hard`) | `easy` |
-| result | string | 결과 (`correct`, `incorrect`, `partial`) | `correct` |
-| isBookmarked | boolean | 북마크 필터 | `true` |
-| search | string | 검색 키워드 | `binary` |
-| page | number | 페이지 번호 (기본: 1) | `2` |
-| limit | number | 페이지 크기 (기본: 10) | `20` |
 
-### 응답 예시
-```json
+| 파라미터 | 타입 | 기본값 | 설명 |
+|---------|------|--------|------|
+| `categoryIds` | `number[]` | - | 카테고리 ID (대분류 전달 시 하위 소분류 자동 포함) |
+| `difficulty` | `string` | - | `easy`, `medium`, `hard` |
+| `result` | `string` | - | `correct`, `incorrect`, `partial` |
+| `isBookmarked` | `boolean` | - | `true`, `false` |
+| `search` | `string` | - | 문제 내용 검색 (JSONB 지원) |
+| `page` | `number` | `1` | 페이지 번호 (>= 1) |
+| `limit` | `number` | `10` | 페이지 크기 (>= 1) |
+
+### 응답 (200 OK)
+
+```typescript
 {
-  "items": [
-    {
-      "id": 1,
-      "questionId": 5,
-      "questionContent": "이진 트리의 최대 깊이를 구하세요.",
-      "categories": ["Tree", "Binary Tree"],
-      "difficulty": "easy",
-      "answerStatus": "correct",
-      "isBookmarked": true,
-      "userAnswer": "재귀를 사용한 DFS",
-      "correctAnswer": "depth = max(left, right) + 1",
-      "aiFeedback": "정확한 접근입니다.",
-      "solvedAt": "2025-01-19T10:30:00.000Z"
-    }
-  ],
-  "statistics": {
-    "totalSolved": 15,
-    "correctCount": 8,
-    "incorrectCount": 6,
-    "partialCount": 1,
-    "correctRate": 53.3
-  },
-  "totalPages": 2,
-  "currentPage": 1
+  items: ProblemBankItem[];
+  totalPages: number;
+  currentPage: number;
 }
+```
+
+**ProblemBankItem**
+
+```typescript
+{
+  id: number;                                        // 문제은행 ID
+  questionId: number;                                // 원본 문제 ID
+  questionContent: string;                           // 문제 내용
+  categories: string[];                              // ["대분류", "소분류"]
+  difficulty: "easy" | "medium" | "hard";           // 난이도
+  answerStatus: "correct" | "incorrect" | "partial"; // 정답 상태
+  isBookmarked: boolean;                            // 북마크 여부
+  userAnswer: string;                               // 사용자 답변
+  correctAnswer: string;                            // 정답
+  aiFeedback: string;                               // AI 피드백
+  solvedAt: string;                                 // ISO 8601 날짜
+}
+```
+
+### 예시
+
+```bash
+GET /problem-bank?categoryIds=1&difficulty=easy&page=1&limit=10
+GET /problem-bank?result=correct&isBookmarked=true
+GET /problem-bank?search=binary
 ```
 
 ---
@@ -59,14 +74,15 @@ GET /problem-bank
 GET /problem-bank/statistics
 ```
 
-### 응답 예시
-```json
+### 응답 (200 OK)
+
+```typescript
 {
-  "totalSolved": 15,
-  "correctCount": 8,
-  "incorrectCount": 6,
-  "partialCount": 1,
-  "correctRate": 53.3
+  totalSolved: number;      // 총 문제 수
+  correctCount: number;     // 정답 수
+  incorrectCount: number;   // 오답 수
+  partialCount: number;     // 부분 정답 수
+  correctRate: number;      // 정답률 (소수점 1자리)
 }
 ```
 
@@ -79,6 +95,7 @@ PATCH /problem-bank/:id/bookmark
 ```
 
 ### Request Body
+
 ```json
 {
   "isBookmarked": true
@@ -86,8 +103,9 @@ PATCH /problem-bank/:id/bookmark
 ```
 
 ### 응답
-- 성공: 200 OK (응답 본문 없음)
-- 실패: 404 Not Found
+
+- **200 OK**: 성공 (응답 본문 없음)
+- **404 Not Found**: 문제 없음 또는 권한 없음
 
 ---
 
@@ -97,37 +115,55 @@ PATCH /problem-bank/:id/bookmark
 GET /quiz/categories
 ```
 
-### 응답 예시
-```json
-[
-  {
-    "id": 1,
-    "name": "Database",
-    "parentId": null,
-    "parent": null
-  },
-  {
-    "id": 2,
-    "name": "Indexing",
-    "parentId": 1,
-    "parent": { "id": 1, "name": "Database", "parentId": null }
-  }
-]
+**인증 불필요**
+
+### 응답 (200 OK)
+
+```typescript
+Array<{
+  id: number;
+  name: string;
+  parentId: number | null;
+  parent: Category | null;
+}>
 ```
 
 ---
 
 ## 난이도 매핑
 
-| DB 값 | 반환 값 |
+| DB 값 | API 응답 |
 |-------|---------|
-| 1, 2 | easy |
-| 3 | medium |
-| 4, 5 | hard |
+| 1-2   | `easy` |
+| 3     | `medium` |
+| 4-5   | `hard` |
+| null  | `medium` |
 
 ---
 
-## 인증
+## 에러 응답
 
-**개발 환경**: `NODE_ENV=development` 시 User ID 1 자동 사용
-**프로덕션**: `req.user.id` 사용
+**400 Bad Request**
+```json
+{
+  "statusCode": 400,
+  "message": ["validation error messages"],
+  "error": "Bad Request"
+}
+```
+
+**401 Unauthorized**
+```json
+{
+  "statusCode": 401,
+  "message": "Unauthorized"
+}
+```
+
+**404 Not Found**
+```json
+{
+  "statusCode": 404,
+  "message": "Problem bank entry not found"
+}
+```
