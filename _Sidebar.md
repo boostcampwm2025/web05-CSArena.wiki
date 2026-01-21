@@ -22,7 +22,7 @@
 <details>
   <summary><h1> 💻 기술 문서 </h1></summary>
   <ul>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.2.2">웹소켓 이벤트 명세서</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.3.0">웹소켓 이벤트 명세서</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%8B%9C%ED%80%80%EC%8A%A4-%ED%94%8C%EB%A1%9C%EC%9A%B0-v.0.0">주요 기능 시퀀스 플로우</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BFE%5D-React-Component-%EA%B5%AC%EC%A1%B0-v.0.0">React Component 구조</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-%EC%B1%84%EC%A0%90-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98">채점 알고리즘</a></li>
