@@ -130,8 +130,32 @@
 }
 ```
 
+# 📌 인증/인가
+
+## 1️⃣ `error` (S→C)
+인증 실패
+
+### ✅ payload
+```
+{
+  message: 
+      | 'Authentication required' // accessToken이 없는 경우
+      | 'Invalid token' // accessToken은 있지만 유효하지 않은 경우
+}
+```
+
 <br />
 <br />
+
+<details>
+  <summary><b>v.0.3.0 변경사항</b></summary>
+  <div>
+    <ul>
+      <li>인증/인가 관련 이벤트(`error`) 생성</li>
+      <li>속성 `message`의 내용을 사용해 에러 내용 구분</li>
+    </ul>
+  </div>
+</details>
 
 <details>
   <summary><b>v.0.2.2 변경사항</b></summary>
