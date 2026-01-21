@@ -508,3 +508,66 @@ Array<{
   curl -X POST "http://localhost:4000/api/singleplay/end" \
     -H "Authorization: Bearer ${TOKEN}"
 
+---
+
+# 마이페이지 API 명세
+
+## 1. 사용자 정보 조회
+
+마이페이지에 필요한 모든 사용자 정보 조회
+
+```
+GET /api/users/me
+```
+
+**Authentication**: Bearer Token (JWT)
+
+```
+Response
+
+{
+  "profile": {
+    "id": 1,
+    "nickname": "username",
+    "profileImage": "https://...",
+    "email": "user@example.com",
+    "oauthProvider": "github",
+    "createdAt": "2025-01-15T10:30:00Z"
+  },
+  "rank": {
+    "tier": "gold",
+    "tierPoint": 1250,
+    "rank": 42
+  },
+  "level": {
+    "level": 42,
+    "expPoint": 4200,
+    "expForCurrentLevel": 200,
+    "expForNextLevel": 100
+  },
+  "matchStats": {
+    "totalMatches": 100,
+    "winCount": 60,
+    "loseCount": 40,
+    "winRate": 60.0
+  },
+  "problemStats": {
+    "totalSolved": 250,
+    "correctCount": 180,
+    "incorrectCount": 50,
+    "partialCount": 20,
+    "correctRate": 72.0
+  },
+  "categoryAnalysis": {
+    "strong": [
+      { "categoryId": 1, "categoryName": "네트워크", "correctRate": 85.5, "totalCount": 50 }
+    ],
+    "weak": [
+      { "categoryId": 2, "categoryName": "운영체제", "correctRate": 55.0, "totalCount": 30 }
+    ],
+    "all": [
+      { "categoryId": 1, "categoryName": "네트워크", "correctRate": 85.5, "totalCount": 50, "correctCount": 43 },
+      { "categoryId": 2, "categoryName": "운영체제", "correctRate": 55.0, "totalCount": 30, "correctCount": 17 }
+    ]
+  }
+}
