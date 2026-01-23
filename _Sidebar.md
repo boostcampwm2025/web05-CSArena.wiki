@@ -84,7 +84,8 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(1%EC%A3%BC%EC%B0%A8,-2025.-12.-12)">1주차 회고록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(2%EC%A3%BC%EC%B0%A8,-2025.-12-.19)">2주차 회고록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(3%EC%A3%BC%EC%B0%A8,-2026.-01.-09)">3주차 회고록</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(4%EC%A3%BC%EC%B0%A8,-2026.-01.-16)">4주차 회고록</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(4%EC%A3%BC%EC%B0%A8,-2026.-01.-16)">4주차 회고록</a></li> 
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0-(5%EC%A3%BC%EC%B0%A8,-2026.-01.-23)">5주차 회고록</a></li>
   </ul>
 </details>
 
