@@ -77,6 +77,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/2026.-01.-19-%ED%9A%8C%EC%9D%98%EB%A1%9D">2026. 01. 19 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/2026.-01.-20-%ED%9A%8C%EC%9D%98%EB%A1%9D">2026. 01. 20 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/2026.-01.-23-%ED%9A%8C%EC%9D%98%EB%A1%9D">2026. 01. 23 회의록</a></li>
+<li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/2026.-01.-26-%ED%9A%8C%EC%9D%98%EB%A1%9D">2026. 01. 26 회의록</a></li>
   </ul>
 </details>
 
