@@ -411,81 +411,6 @@ Array<{
 ```
 
   ---
- ## 4. 게임 종료
-
-```
-  POST api/singleplay/end
-```
-
-  진행 중인 게임을 명시적으로 종료하고 최종 통계를 받습니다.
-
-```
-  Request
-
-  POST /api/singleplay/end
-  Authorization: Bearer {token}
-
-  Response
-
-  {
-    "message": "게임이 종료되었습니다.",
-    "finalStats": {
-      "totalQuestions": 10,
-      "answeredQuestions": 7,
-      "correctAnswers": 5,
-      "totalScore": 85
-    }
-  }
-```
-
-  Response Fields
-
-  | Field                        | Type   | Description |
-  |------------------------------|--------|-------------|
-  | message                      | string | 종료 메시지      |
-  | finalStats.totalQuestions    | number | 총 문제 수      |
-  | finalStats.answeredQuestions | number | 답변한 문제 수    |
-  | finalStats.correctAnswers    | number | 정답 수        |
-  | finalStats.totalScore        | number | 최종 점수       |
-
-  Status Codes
-
-  - 200 OK: 성공
-  - 401 Unauthorized: 인증 실패
-  - 404 Not Found: 게임 세션 없음
-  - 500 Internal Server Error: 서버 오류
-
-  Notes
-
-  - 게임 종료 시 세션이 즉시 삭제됩니다
-  - 이미 완료된 게임도 종료 가능합니다
-  - 모든 문제를 풀면 자동으로 게임이 완료 처리됩니다
-
-  ---
-
-  세션 관리
-
-  자동 정리 (TTL)
-
-  - 진행 중인 게임: 30분 후 자동 삭제
-  - 완료된 게임: 5분 후 자동 삭제
-
-  게임 상태
-
-  - playing: 진행 중
-  - completed: 완료됨
-
-  ---
-  에러 코드 정리
-
-  | Status | Error                 | Description           |
-  |--------|-----------------------|-----------------------|
-  | 400    | Bad Request           | 잘못된 요청 데이터            |
-  | 401    | Unauthorized          | 인증 실패                 |
-  | 404    | Not Found             | 리소스 없음 (세션, 문제, 카테고리) |
-  | 500    | Internal Server Error | 서버 내부 오류              |
-
-  ---
   ## 사용 예시
 
   ### 전체 플로우
@@ -494,8 +419,8 @@ Array<{
   curl -X GET "http://localhost:4000/api/singleplay/categories" \
     -H "Authorization: Bearer ${TOKEN}"
 
-  2. 게임 시작 (문제 10개 받기)
-  curl -X GET "http://localhost:4000/api/singleplay/questions?categoryId=1,2" \
+  2. 게임 시작 (문제 1개 받기)
+  curl -X GET "http://localhost:4000/api/singleplay/question?categoryId=1,2" \
     -H "Authorization: Bearer ${TOKEN}"
 
   3. 답안 제출
@@ -503,10 +428,6 @@ Array<{
     -H "Authorization: Bearer ${TOKEN}" \
     -H "Content-Type: application/json" \
     -d '{"questionId": 123, "answer": "B"}'
-
-  4. 게임 종료
-  curl -X POST "http://localhost:4000/api/singleplay/end" \
-    -H "Authorization: Bearer ${TOKEN}"
 
 ---
 
