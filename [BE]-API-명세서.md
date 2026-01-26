@@ -169,14 +169,12 @@ Array<{
 ```
 
 # 싱글플레이 API 명세
+```
+ 1. 카테고리 목록 조회
 
-## 1. 카테고리 목록 조회
-```
-  GET api/singleplay/categories
-```
+  GET /api/singleplay/categories
   게임에 사용 가능한 대분류 카테고리 목록을 조회합니다.
 
-```
   Request
 
   GET /api/singleplay/categories
@@ -196,7 +194,6 @@ Array<{
       }
     ]
   }
-```
 
   Status Codes
 
@@ -205,19 +202,16 @@ Array<{
   - 500 Internal Server Error: 서버 오류
 
   ---
- ## 2. 문제 요청 (게임 시작)
-```
-  GET api/singleplay/questions
-```
+  2. 문제 요청 (1개)
 
-  선택한 카테고리의 문제 10개를 조회하고 게임을 시작합니다.
+  GET /api/singleplay/question
+  선택한 카테고리의 문제 1개를 조회합니다.
 
-```
   Request
 
-  GET /api/singleplay/questions?categoryId=1,2
+  GET /api/singleplay/question?categoryId=1,2
   Authorization: Bearer {token}
-```
+
   Query Parameters
 
   | Parameter  | Type     | Required | Description         |
@@ -227,72 +221,53 @@ Array<{
   Request Examples
 
   ## 단일 카테고리
-```
-  GET /api/singleplay/questions?categoryId=1
-```
+  GET /api/singleplay/question?categoryId=1
 
   ## 복수 카테고리
-```
-  GET /api/singleplay/questions?categoryId=1,2,3
-```
+  GET /api/singleplay/question?categoryId=1,2,3
 
-```
   Response
 
   {
-    "questions": [
-      {
-        "id": 123,
-        "questionType": "multiple",
-        "content": "{\"question\":\"TCP의 3-way handshake 과정을 올바르게 설명한 
-  것은?\",\"options\":{\"A\":\"SYN → ACK → SYN-ACK\",\"B\":\"SYN → SYN-ACK → ACK\",\"C\":\"ACK → 
-  SYN → SYN-ACK\",\"D\":\"SYN-ACK → SYN → ACK\"}}",
-        "difficulty": 3,
-        "category": ["네트워크", "TCP/IP"]
+    "question": {
+      "id": 123,
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "TCP의 3-way handshake 과정을 올바르게 설명한 것은?",
+      "options": {
+        "A": "SYN → ACK → SYN-ACK",
+        "B": "SYN → SYN-ACK → ACK",
+        "C": "ACK → SYN → SYN-ACK",
+        "D": "SYN-ACK → SYN → ACK"
       },
-      {
-        "id": 124,
-        "questionType": "short",
-        "content": "HTTP와 HTTPS의 차이점을 설명하세요.",
-        "difficulty": 2,
-        "category": ["네트워크", "HTTP"]
-      },
-      {
-        "id": 125,
-        "questionType": "essay",
-        "content": "데이터베이스 정규화의 목적과 각 정규형에 대해 설명하세요.",
-        "difficulty": 5,
-        "category": ["DB", "정규화"]
-      }
-    ]
+      "category": ["네트워크", "TCP/IP"]
+    }
   }
-```
 
   Question Types
 
-  | Type     | Description           |
-  |----------|-----------------------|
-  | multiple | 객관식 (A, B, C, D 중 선택) |
-  | short    | 단답형                   |
-  | essay    | 서술형                   |
+  | Type            | Description           |
+  |-----------------|-----------------------|
+  | multiple_choice | 객관식 (A, B, C, D 중 선택) |
+  | short_answer    | 단답형                   |
+  | essay           | 서술형                   |
 
   Difficulty Levels
 
-  | Level        | Score | Description |
-  |--------------|-------|-------------|
-  | 1-2 (Easy)   | 10점   | 쉬움          |
-  | 3-4 (Medium) | 20점   | 보통          |
-  | 5 (Hard)     | 30점   | 어려움         |
+  | Level  | Score | Description |
+  |--------|-------|-------------|
+  | easy   | 10점   | 쉬움          |
+  | medium | 20점   | 보통          |
+  | hard   | 30점   | 어려움         |
 
   Status Codes
 
   - 200 OK: 성공
   - 400 Bad Request: 잘못된 요청 (categoryId 누락 등)
   - 401 Unauthorized: 인증 실패
-  - 404 Not Found: 존재하지 않는 카테고리
+  - 404 Not Found: 존재하지 않는 카테고리 또는 문제 없음
   - 500 Internal Server Error: 서버 오류
 
-```
   Error Response
 
   {
@@ -300,17 +275,13 @@ Array<{
     "message": "존재하지 않는 카테고리가 있습니다: 999",
     "error": "Not Found"
   }
-```
 
   ---
- ## 3. 답안 제출
-```
-  POST api/singleplay/submit
-```
+  3. 답안 제출
 
+  POST /api/singleplay/submit
   문제에 대한 답안을 제출하고 채점 결과를 받습니다.
 
-```
   Request
 
   POST /api/singleplay/submit
@@ -321,7 +292,6 @@ Array<{
     "questionId": 123,
     "answer": "B"
   }
-```
 
   Request Body
 
@@ -335,100 +305,77 @@ Array<{
   - 객관식: "A", "B", "C", "D" 중 하나
   - 단답형/서술형: 문자열
 
-```
   Response
 
   {
-    "grade": {
-      "answer": "B",
-      "isCorrect": true,
-      "score": 10,
-      "feedback": "정답입니다!"
+    "score": 20,
+    "question": {
+      "id": 123,
+      "content": "TCP의 3-way handshake 과정을 올바르게 설명한 것은?",
+      "correctAnswer": "B"
     },
-    "totalScore": 120
+    "userAnswer": "B",
+    "correctAnswer": "B",
+    "aiFeedback": "정답입니다! TCP 3-way handshake는 SYN → SYN-ACK → ACK 순서로 진행됩니다."
   }
-```
 
   Response Fields
 
-  | Field           | Type    | Description     |
-  |-----------------|---------|-----------------|
-  | grade.answer    | string  | 제출한 답안          |
-  | grade.isCorrect | boolean | 정답 여부           |
-  | grade.score     | number  | AI 채점 점수 (0-10) |
-  | grade.feedback  | string  | 피드백 메시지         |
-  | totalScore      | number  | 현재까지 총점         |
+  | Field                  | Type          | Description    |
+  |------------------------|---------------|----------------|
+  | score                  | number        | 최종 점수 (난이도 반영) |
+  | question.id            | number        | 문제 ID          |
+  | question.content       | string/object | 문제 내용          |
+  | question.correctAnswer | string        | 정답             |
+  | userAnswer             | string        | 제출한 답안         |
+  | correctAnswer          | string        | 정답             |
+  | aiFeedback             | string        | AI 피드백         |
 
   Scoring Rules
 
   최종 점수 = (AI 점수 / 10) × 난이도별 만점
 
-  - Easy (난이도 1-2): (score / 10) × 10
-  - Medium (난이도 3-4): (score / 10) × 20
-  - Hard (난이도 5): (score / 10) × 30
+  - easy (난이도 1-2): (score / 10) × 10
+  - medium (난이도 3-4): (score / 10) × 20
+  - hard (난이도 5): (score / 10) × 30
+
+  오답 시 0점
 
   Status Codes
 
   - 200 OK: 성공
   - 400 Bad Request: 잘못된 요청
-    - 발급받지 않은 문제 ID
-    - 이미 답변한 문제
-    - 이미 완료된 게임
   - 401 Unauthorized: 인증 실패
-  - 404 Not Found: 게임 세션 없음 또는 존재하지 않는 문제
+  - 404 Not Found: 존재하지 않는 문제
   - 500 Internal Server Error: 채점 오류
 
-```
-  Error Responses
+  Error Response
 
-  // 발급받지 않은 문제
-  {
-    "statusCode": 400,
-    "message": "요청하지 않은 문제입니다.",
-    "error": "Bad Request"
-  }
-
-  // 중복 제출
-  {
-    "statusCode": 400,
-    "message": "이미 답변한 문제입니다.",
-    "error": "Bad Request"
-  }
-
-  // 완료된 게임
-  {
-    "statusCode": 400,
-    "message": "이미 완료된 게임입니다.",
-    "error": "Bad Request"
-  }
-
-  // 세션 없음
   {
     "statusCode": 404,
-    "message": "게임 세션을 찾을 수 없습니다",
+    "message": "존재하지 않는 문제입니다.",
     "error": "Not Found"
   }
-```
 
   ---
-  ## 사용 예시
+  사용 예시
 
-  ### 전체 플로우
+  전체 플로우
 
-  1. 카테고리 조회
+  ### 1. 카테고리 조회
   curl -X GET "http://localhost:4000/api/singleplay/categories" \
     -H "Authorization: Bearer ${TOKEN}"
 
-  2. 게임 시작 (문제 1개 받기)
+  ### 2. 문제 1개 받기
   curl -X GET "http://localhost:4000/api/singleplay/question?categoryId=1,2" \
     -H "Authorization: Bearer ${TOKEN}"
 
-  3. 답안 제출
+  ### 3. 답안 제출
   curl -X POST "http://localhost:4000/api/singleplay/submit" \
     -H "Authorization: Bearer ${TOKEN}" \
     -H "Content-Type: application/json" \
     -d '{"questionId": 123, "answer": "B"}'
-
+```
 ---
 
 # 마이페이지 API 명세
