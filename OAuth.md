@@ -1,5 +1,3 @@
-# GitHub OAuth 인증 구현 문서
-
 ## 1. JWT vs Session 비교
 
 ### 1.1 현재 서비스 특성
