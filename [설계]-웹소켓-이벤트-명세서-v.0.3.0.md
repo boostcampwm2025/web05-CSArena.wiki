@@ -106,7 +106,7 @@
 
 ### ✅ ack res payload
 ```
-{ ok: true; } | { ok: false; error: string; }
+{ ok: true; opponentSubmitted: boolean } | { ok: false; error: string; }
 ```
 
 ## 6️⃣ `opponent:submitted` (S→C)
@@ -146,6 +146,15 @@
 
 <br />
 <br />
+
+<details>
+  <summary><b>v.0.3.1 변경사항</b></summary>
+  <div>
+    <ul>
+      <li>상대의 답안 제출 여부를 판단하기 위해 submit:answer 이벤트의 ok응답에 opponentSubmitted: boolean 타입 추가 </li>
+    </ul>
+  </div>
+</details>
 
 <details>
   <summary><b>v.0.3.0 변경사항</b></summary>
