@@ -96,5 +96,6 @@
   <summary><h1>🎸 기타</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%ED%83%80%5D-Web05-%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%82%AC%EC%A0%84-%EC%9E%90%EB%A3%8C">Web05 시니어 리뷰어 피드백 사전 자료</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EB%8D%B0%EB%AA%A8-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B0%8F-QA">피드백 및 QA</a></li>
   </ul>
 </details>
