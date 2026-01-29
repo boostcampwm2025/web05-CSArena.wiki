@@ -326,7 +326,7 @@ CREATE TABLE matches_2024_01 PARTITION OF matches
 
 ## 6. 결론
 
-PostgreSQL을 선택한 핵심 이유:
+PostgreSQL을 선택한 이유는 다음과 같습니다.
 
 1. **JSONB**: 유연한 데이터 구조 저장 (객관식 문제의 복잡한 구조)
 2. **ENUM**: 타입 안전한 열거형 데이터 관리
