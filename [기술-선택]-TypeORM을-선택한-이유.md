@@ -1,5 +1,3 @@
-# TypeORM 선택 이유
-
 ## 1. 개요
 
 본 프로젝트는 NestJS 기반의 백엔드 서버를 구축하며, ORM(Object-Relational Mapping)으로 **TypeORM**을 선택했습니다. 이는 팀의 경험과 기술 스택, 그리고 프로젝트 요구사항을 종합적으로 고려한 결정입니다.
