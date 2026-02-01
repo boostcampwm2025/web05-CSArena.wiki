@@ -46,9 +46,8 @@ CS 아레나는 **실시간 1:1 대결**과 **RAG 기반 문제 출제**를 결�
 
 <div align="center">
 
-| [박수완](https://github.com/PSW99) | [박영준](https://github.com/NAKTA-Y) | [황재호](https://github.com/woghrk12) | [김민우](https://github.com/MINU234) | [최재영](https://github.com/Enble) |
-|:---:|:---:|:---:|:---:|:---:|
-| [![PSW99](https://github.com/PSW99.png?size=80)](https://github.com/PSW99) | [![NAKTA-Y](https://github.com/NAKTA-Y.png?size=80)](https://github.com/NAKTA-Y) | [![woghrk12](https://github.com/woghrk12.png?size=80)](https://github.com/woghrk12) | [![MINU234](https://github.com/MINU234.png?size=80)](https://github.com/MINU234) | [![Enble](https://github.com/Enble.png?size=80)](https://github.com/Enble) |
-| Backend | Backend | Frontend | Frontend | Infra |
+|                       [박수완](https://github.com/PSW99)                       |                         [박영준](https://github.com/NAKTA-Y)                         |                          [황재호](https://github.com/woghrk12)                          |                         [김민우](https://github.com/MINU234)                         |                       [최재영](https://github.com/Enble)                       |
+|:---------------------------------------------------------------------------:|:---------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------:|:---------------------------------------------------------------------------:|
+| [![PSW99](https://github.com/PSW99.png?size=100)](https://github.com/PSW99) | [![NAKTA-Y](https://github.com/NAKTA-Y.png?size=400)](https://github.com/NAKTA-Y) | [![woghrk12](https://github.com/woghrk12.png?size=100)](https://github.com/woghrk12) | [![MINU234](https://github.com/MINU234.png?size=100)](https://github.com/MINU234) | [![Enble](https://github.com/Enble.png?size=100)](https://github.com/Enble) |
 
 </div>
