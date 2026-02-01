@@ -9,7 +9,7 @@
   </ul>
 </details>
 
-<details>
+<details open>
   <summary><h1>⚖️ 기술 선정 및 의사결정</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PDF-Loader-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">PDF Loader 비교 및 선택 이유</a></li>
@@ -20,7 +20,7 @@
   </ul>
 </details>
 
-<details>
+<details open>
   <summary><h1>🏗️ 시스템 설계 및 명세</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BDB%5D-ERD">ERD</a></li>
@@ -32,7 +32,7 @@
   </ul>
 </details>
 
-<details>
+<details open>
   <summary><h1>🧠 핵심 기능 및 구현</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EA%B8%B0%EB%B0%98-%EB%AC%B8%EC%A0%9C-%EC%B6%9C%EC%A0%9C-%EC%B1%84%EC%A0%90-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84">RAG 기반 문제 출제 채점 기능 설계</a></li>
