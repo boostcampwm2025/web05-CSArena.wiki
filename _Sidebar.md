@@ -38,19 +38,6 @@
   </ul>
 </details>
 
-<details>
-  <summary><h1>🎯 트러블 슈팅</h1></summary>
-  <ul>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%83%80%EC%9D%B4%EB%A8%B8-%EB%8F%99%EA%B8%B0%ED%99%94">실시간 타이머 동기화</a></li>
-  </ul>
-</details>
-
-<details>
-  <summary><h1>📖 학습</h1></summary>
-  <ul>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%ED%95%99%EC%8A%B5%EC%A0%95%EB%A6%AC%5D-Tailwind-%ED%81%B4%EB%9E%98%EC%8A%A4">Tailwind 클래스</a></li>
-  </ul>
-</details>
 
 <details>
   <summary><h1>📚 회의록</h1></summary>
