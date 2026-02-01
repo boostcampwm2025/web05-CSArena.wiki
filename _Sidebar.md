@@ -33,7 +33,6 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EA%B8%B0%EB%B0%98-%EB%AC%B8%EC%A0%9C-%EC%B6%9C%EC%A0%9C-%EC%B1%84%EC%A0%90-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84">RAG 기반 문제 출제 채점 기능 설계</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EB%9F%B0%ED%83%80%EC%9E%84-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">RAG 런타임 파이프라인</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-%EA%B3%A0%ED%92%88%EC%A7%88-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%A0%84%EC%B2%98%EB%A6%AC-%EA%B3%BC%EC%A0%95">고품질 데이터를 위한 전처리 과정</a></li>
-<li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세서</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/OAuth">GitHub OAuth</a></li>
 <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%8B%B1%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8">싱글플레이 다이어그램</a></li>
   </ul>
