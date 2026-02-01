@@ -1,3 +1,6 @@
+
+<img width="1392" height="768" alt="image" src="https://github.com/user-attachments/assets/3bd9654e-87d2-4a23-9ba6-436b6b3423d2" />
+
 <div align="center">
 
 # ⚔️ CS Arena
