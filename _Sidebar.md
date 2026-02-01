@@ -10,34 +10,39 @@
 </details>
 
 <details>
-  <summary><h1>🛠️ 기술 선택 문서</h1></summary>
+  <summary><h1>⚖️ 기술 선정 및 의사결정</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PDF-Loader-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">PDF Loader 비교 및 선택 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PostgreSQL%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">PostgreSQL을 선택한 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">TypeORM을 선택한 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">WebSocket을 선택한 이유</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/Secrets-as-Code:-SOPS%EC%99%80-age%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EA%B4%80%EB%A6%AC-%EC%9E%90%EB%8F%99%ED%99%94">SOPS + age를 활용한 시크릿 관리 자동화</a></li>
-<li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EB%A7%A4%EC%B9%AD-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D">매칭 알고리즘 비교 및 선택과정</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EB%A7%A4%EC%B9%AD-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D">매칭 알고리즘 비교 및 선택과정</a></li>
   </ul>
 </details>
 
 <details>
-  <summary><h1> 💻 기술 문서 </h1></summary>
+  <summary><h1>🏗️ 시스템 설계 및 명세</h1></summary>
   <ul>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.3.0">웹소켓 이벤트 명세서</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%8B%9C%ED%80%80%EC%8A%A4-%ED%94%8C%EB%A1%9C%EC%9A%B0-v.0.0">주요 기능 시퀀스 플로우</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BFE%5D-React-Component-%EA%B5%AC%EC%A1%B0-v.0.0">React Component 구조</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-%EC%B1%84%EC%A0%90-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98">채점 알고리즘</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BDB%5D-ERD">ERD</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-ETL-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84-%EB%8B%A8%EA%B3%84">ETL 파이프라인 구현 단계</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EA%B8%B0%EB%B0%98-%EB%AC%B8%EC%A0%9C-%EC%B6%9C%EC%A0%9C-%EC%B1%84%EC%A0%90-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84">RAG 기반 문제 출제 채점 기능 설계</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EB%9F%B0%ED%83%80%EC%9E%84-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">RAG 런타임 파이프라인</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-%EA%B3%A0%ED%92%88%EC%A7%88-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%A0%84%EC%B2%98%EB%A6%AC-%EA%B3%BC%EC%A0%95">고품질 데이터를 위한 전처리 과정</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%8B%9C%ED%80%80%EC%8A%A4-%ED%94%8C%EB%A1%9C%EC%9A%B0-v.0.0">주요 기능 시퀀스 플로우</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.3.0">웹소켓 이벤트 명세서</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BFE%5D-React-Component-%EA%B5%AC%EC%A1%B0-v.0.0">React Component 구조</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%8B%B1%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8">싱글플레이 다이어그램</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/OAuth">GitHub OAuth</a></li>
-<li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%8B%B1%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8">싱글플레이 다이어그램</a></li>
   </ul>
 </details>
 
+<details>
+  <summary><h1>🧠 핵심 기능 및 구현</h1></summary>
+  <ul>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EA%B8%B0%EB%B0%98-%EB%AC%B8%EC%A0%9C-%EC%B6%9C%EC%A0%9C-%EC%B1%84%EC%A0%90-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84">RAG 기반 문제 출제 채점 기능 설계</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EB%9F%B0%ED%83%80%EC%9E%84-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">RAG 런타임 파이프라인</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-ETL-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84-%EB%8B%A8%EA%B3%84">ETL 파이프라인 구현 단계</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-%EA%B3%A0%ED%92%88%EC%A7%88-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%A0%84%EC%B2%98%EB%A6%AC-%EA%B3%BC%EC%A0%95">고품질 데이터를 위한 전처리 과정</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-%EC%B1%84%EC%A0%90-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98">채점 알고리즘</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/Secrets-as-Code:-SOPS%EC%99%80-age%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EA%B4%80%EB%A6%AC-%EC%9E%90%EB%8F%99%ED%99%94">SOPS + age를 활용한 시크릿 관리 자동화</a></li>
+  </ul>
+</details>
 
 <details>
   <summary><h1>📚 회의록</h1></summary>
@@ -66,7 +71,6 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/2026.-01.-23-%ED%9A%8C%EC%9D%98%EB%A1%9D">2026. 01. 23 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/2026.-01.-26-%ED%9A%8C%EC%9D%98%EB%A1%9D">2026. 01. 26 회의록</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/2026.-01.-27-%ED%9A%8C%EC%9D%98%EB%A1%9D">2026. 01. 27 회의록</a></li>
-</li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/2026.-01.-28-%ED%9A%8C%EC%9D%98%EB%A1%9D">2026. 01. 28 회의록</a></li>
   </ul>
 </details>
