@@ -25,7 +25,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BDB%5D-ERD">ERD</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EC%8B%9C%ED%80%80%EC%8A%A4-%ED%94%8C%EB%A1%9C%EC%9A%B0-v.0.0">주요 기능 시퀀스 플로우</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.3.0">웹소켓 이벤트 명세서</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.3.1">웹소켓 이벤트 명세서</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%5BFE%5D-React-Component-%EA%B5%AC%EC%A1%B0-v.1.0">React Component 구조</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EC%8B%B1%EA%B8%80%ED%94%8C%EB%A0%88%EC%9D%B4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8">싱글플레이 다이어그램</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/OAuth">GitHub OAuth</a></li>
