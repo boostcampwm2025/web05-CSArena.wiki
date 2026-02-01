@@ -1,4 +1,4 @@
-<details>
+<details open>
   <summary><h1>🏠 팀문화</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%ED%8C%80-%EA%B7%9C%EC%B9%99%5D-Issue,-PR-%EA%B7%9C%EC%B9%99">Issue, PR 규칙</a></li>
