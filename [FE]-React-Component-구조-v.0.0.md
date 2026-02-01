@@ -1,6 +1,6 @@
 # 📌 컴포넌트 구조도
-
-<img alt="image" src="https://github.com/user-attachments/assets/11ae26bb-8428-4e39-8f14-082cfeebe901" />
+## 1️⃣ 전체 컴포넌트 구조도
+<img alt="image" src="https://github.com/user-attachments/assets/47133066-2936-425e-9520-f805685614b3" />
 
 ```
 [UseProvider]
@@ -8,19 +8,57 @@
    └─ [App]
       ├─ scene = 'home'
       │  └─ [Home]
-      └─ scene = 'match'
-         └─ [MatchProvider]
-            └─ [Match]
-               ├─ matchState = 'matching'
-               │  └─ [Matching]
-               └─ matchState = 'inGame'
-                  └─ [RoundProvider]
-                     └─ [InGame]
-                        ├─ [TopBar] (always)
-                        └─ (roundState)
-                           ├─ 'preparing'    -> [Preparing]
-                           ├─ 'playing'      -> [Playing]
-                           └─ 'round-result' -> [RoundResult]
+      ├─ scene = 'match'
+      │  └─ [MatchProvider]
+      │     └─ [Match]
+      ├─ scene = 'single-play'
+      │  └─ [SinglePlayProvider]
+      │     └─ [SinglePlay]
+      ├─ scene = 'problem-bank'
+      │  └─ [ProblemBank]
+      ├─ scene = 'my-page'
+      │  └─ [MyPage]
+      └─ scene = 'leaderboard'
+         └─ [Leaderboard]
+```
+
+## 2️⃣ 매치 관련 컴포넌트 구조도
+
+<img alt="image" src="https://github.com/user-attachments/assets/10d84cee-f839-48c8-aff7-1ed015f3952e" />
+
+```
+[MatchProvider]
+└─ [Match]
+   └─ [RoundProvider]
+      ├─ matchState = 'matching'
+      │  └─ [Matching]
+      ├─ matchState = 'in-game'
+      │  └─ [InGame]
+      │     ├─ [TopBar]
+      │     ├─ roundState = 'preparing'
+      │     │  └─ [Preparing]
+      │     ├─ roundState = 'playing'
+      │     │  └─ [Playing]
+      │     └─ roundState = 'round-result'
+      │        └─ [RoundResult]
+      └─ matchState = 'match-end'
+         └─ [MatchResult]
+```
+
+## 3️⃣ 셀프 학습 관련 컴포넌트 구조도
+
+<img width="683" height="526" alt="image" src="https://github.com/user-attachments/assets/ea01391c-b951-405f-ab5c-28b224982e04" />
+
+```
+[SinglePlayProvider]
+└─ [SinglePlay]
+   ├─ [TopBar]
+   ├─ phase = 'preparing'
+   │  └─ [Preparing]
+   ├─ phase = 'playing'
+   │  └─ [Playing]
+   └─ phase = 'result'
+      └─ [RoundResult]
 ```
 
 # 📝 Context Provider가 관리하는 상태
@@ -86,15 +124,49 @@ RoundProvider는 4개의 Context로 상태를 분리하여 제공.
 - `opponentAnswer: string, opponentDelta: number, opponentTotal: number, opponentIsCorrect: boolean`: 상대방의 라운드 결과
 - `bestAnswer: string, explanation: string`: 이번 라운드의 모범 답안 및 해설
 
+## 4️⃣ SinglePlayProvider
+`scene='single-play'` 구간에서 카테고리 선택(`preparing`), 문제 풀이(`playing`), 채점 결과(`result`)를 HTTP 요청/응답 기반으로 갱신하고 하위 UI가 필요한 속성만 사용하도록 Context를 분리하여 제공.
+
+### Scope
+- Mounted at: `App.tsx`의 `case: 'single-play'` 분기 내부
+- Consumers: `useRound()`를 호출하는 `SinglePlay` 하위 컴포넌트들 (사용자가 선택한 카테고리, 출제된 문제 및 체점 결과 등의 셀프 학습과 관련된 정보가 필요한 컴포넌트들)
+
+### States
+SinglePlayProvider는 4개의 Context로 상태를 분리하여 제공.
+
+#### 1) CategoryCtx (`useCategory`)
+사용자가 셀프 학습 모드를 사용할 때 어떤 카테고리의 문제들이 출제될 지 선택한 값.
+- `selectedCategoryIds: number[]`: 사용자가 선택한 카테고리의 아이디를 배열로 저장. 서버로 아이디를 전송할 때는 쉼표(`,`)를 구분자로 사용.
+
+#### 2) PhaseCtx(`usePhase`)
+셀프 학습 모드의 카테고리 선택 -> 문제 풀이 -> 채점 결과 화면 분기를 위한 값.
+- `phase: 'preparing' | 'playing' | 'result'`: 셀프 학습 모드 플로우 (카테고리 선택: `preparing`, 문제 풀이: `playing`, 채점 결과: `result`)
+
+#### 3) QuestionCtx (`useQuestion`)
+셀프 학습 모드에서 출제된 문제 데이터 제공
+- `curQuestion: Question | null`: 현재 라운드에서 제공될 문제 데이터
+
+#### 4) MatchCtx (`useMatchId`)
+사용자가 카테고리 선택 후 셀프 학습 모드를 시작할 때부터 뒤로 가기 버튼을 통해 종료할 때까지의 출제된 문제를 하나의 매치로 묶기 위한 데이터
+- `matchId: number | null`: 매치 아이디. 해당 매치 아이디로 출제됬던 문제 데이터를 조회할 때 사용.
+
 <br />
 <br />
 
 <details>
+  <summary><b>v.1.0 변경사항</b></summary>
+  <ul>
+    <li>셀프 학습 모드, 문제은행, 마이페이지, 리더보드 씬 추가</li>
+    <li>컴퍼넌트 전체 구조 이미지를 추가된 씬을 포함한 이미지로 수정</li>
+    <li>FE 컴포넌트의 전체 트리 구조에 추가된 씬 구조 추가</li>
+    <li>SinglePlayProvider에 대한 설명 추가</li>
+  </ul>  
+</details>
+
+<details>
   <summary><b>v.0.0 변경사항</b></summary>
-  <div>
-    <ul>
-      <li>FE 컴포넌트의 전체 구조 이미지 및 트리 구조 추가</li>
-      <li>각 Context Provider(UserProvider, SceneProvider, MatchProvider, RoundProvider)가 관리하는 상태에 대한 설명 추가</li>
-    </ul>
-  </div>
+  <ul>
+    <li>FE 컴포넌트의 전체 구조 이미지 및 트리 구조 추가</li>
+    <li>각 Context Provider(UserProvider, SceneProvider, MatchProvider, RoundProvider)가 관리하는 상태에 대한 설명 추가</li>
+  </ul>
 </details>
