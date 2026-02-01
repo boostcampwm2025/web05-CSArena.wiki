@@ -42,31 +42,6 @@ CS 아레나는 **실시간 1:1 대결**과 **RAG 기반 문제 출제**를 결�
 
 ---
 
-## 📚 Wiki 둘러보기
-
-### 🏠 팀문화
-- [Issue, PR 규칙](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%ED%8C%80-%EA%B7%9C%EC%B9%99%5D-Issue,-PR-%EA%B7%9C%EC%B9%99)
-- [그라운드 룰](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%ED%8C%80-%EA%B7%9C%EC%B9%99%5D-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [팀 컨벤션](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%ED%8C%80-%EA%B7%9C%EC%B9%99%5D-%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-### 🛠️ 기술 선택
-- [WebSocket 선택 이유](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
-- [PostgreSQL 선택 이유](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PostgreSQL%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
-- [PDF Loader 비교 및 선택](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PDF-Loader-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0)
-- [매칭 알고리즘 비교 및 선택](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EB%A7%A4%EC%B9%AD-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
-
-### 💻 기술 문서
-- [API 명세서](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-API-%EB%AA%85%EC%84%B8%EC%84%9C)
-- [웹소켓 이벤트 명세서](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EC%84%A4%EA%B3%84%5D-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%85%EC%84%B8%EC%84%9C-v.0.3.0)
-- [ERD](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BDB%5D-ERD)
-- [채점 알고리즘](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-%EC%B1%84%EC%A0%90-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
-- [RAG 기반 문제 출제 설계](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EA%B8%B0%EB%B0%98-%EB%AC%B8%EC%A0%9C-%EC%B6%9C%EC%A0%9C-%EC%B1%84%EC%A0%90-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
-
-### 🎯 트러블 슈팅
-- [실시간 타이머 동기화](https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%83%80%EC%9D%B4%EB%A8%B8-%EB%8F%99%EA%B8%B0%ED%99%94)
-
----
-
 ## 👥 팀원
 
 <div align="center">
