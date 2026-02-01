@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚔️ CS 아레나
+# ⚔️ CS Areana
 
 **CS 학습을 게임처럼, 실력은 면접처럼!**
 
