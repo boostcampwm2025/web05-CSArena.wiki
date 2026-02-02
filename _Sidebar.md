@@ -10,13 +10,14 @@
 </details>
 
 <details open>
-  <summary><h1>⚖️ 기술 선정 및 의사결정</h1></summary>
+  <summary><h1>⚖️ 문제 해결</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PDF-Loader-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">PDF Loader 비교 및 선택 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PostgreSQL%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">PostgreSQL을 선택한 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-TypeORM%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0">TypeORM을 선택한 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">WebSocket을 선택한 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EB%A7%A4%EC%B9%AD-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D">매칭 알고리즘 비교 및 선택과정</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EA%B2%8C%EC%9E%84-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%ED%86%B5%ED%95%A9">성능 최적화: 게임 문제 조회 쿼리 통합</a></li>
   </ul>
 </details>
 
