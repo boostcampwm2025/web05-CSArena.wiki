@@ -18,6 +18,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-WebSocket-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">WebSocket을 선택한 이유</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%EB%A7%A4%EC%B9%AD-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D">매칭 알고리즘 비교 및 선택과정</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EA%B2%8C%EC%9E%84-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%ED%86%B5%ED%95%A9">성능 최적화: 게임 문제 조회 쿼리 통합</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/Secrets-as-Code:-SOPS%EC%99%80-age%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EA%B4%80%EB%A6%AC-%EC%9E%90%EB%8F%99%ED%99%94">SOPS + age를 활용한 시크릿 관리 자동화</a></li>
   </ul>
 </details>
 
@@ -41,7 +42,6 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-ETL-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84-%EB%8B%A8%EA%B3%84">ETL 파이프라인 구현 단계</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-%EA%B3%A0%ED%92%88%EC%A7%88-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%A0%84%EC%B2%98%EB%A6%AC-%EA%B3%BC%EC%A0%95">고품질 데이터를 위한 전처리 과정</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-%EC%B1%84%EC%A0%90-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98">채점 알고리즘</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/Secrets-as-Code:-SOPS%EC%99%80-age%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EA%B4%80%EB%A6%AC-%EC%9E%90%EB%8F%99%ED%99%94">SOPS + age를 활용한 시크릿 관리 자동화</a></li>
   </ul>
 </details>
 
