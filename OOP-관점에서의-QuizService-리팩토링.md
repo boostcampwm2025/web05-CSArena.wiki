@@ -2,8 +2,6 @@
 
 QuizService의 비대한 코드(800줄 이상)를 객체지향 설계 원칙(SOLID)에 따라 리팩토링하였습니다. 특히 **SRP(단일 책임 원칙)**와 **OCP(개방-폐쇄 원칙)**를 중점적으로 적용하여 유지보수성과 확장성을 크게 향상시켰습니다.
 
----
-
 ## 1. 이전 코드의 문제점
 
 ### 1.1 SRP(단일 책임 원칙) 위반
@@ -57,8 +55,6 @@ getScoreDescription(questionType: string): string {
 - 새로운 문제 유형(예: `coding`) 추가 시 여러 `switch-case` 문을 모두 수정해야 함
 - 수정 누락 가능성이 높음
 - 기존 코드 변경으로 인한 회귀 버그 위험
-
----
 
 ## 2. 리팩토링 설계
 
@@ -192,8 +188,6 @@ classDiagram
     QuestionConverterService --> QuestionTypeStrategy
 ```
 
----
-
 ## 3. SOLID 원칙 적용
 
 ### 3.1 SRP (단일 책임 원칙)
@@ -306,8 +300,6 @@ export class QuestionConverterService {
 }
 ```
 
----
-
 ## 4. 개발 편의성 향상
 
 ### 4.1 테스트 용이성
@@ -345,8 +337,6 @@ describe('MultipleChoiceStrategy', () => {
 [MultipleChoiceStrategy] 객관식 질문 변환 실패 (ID: 123): Invalid JSON format
 [ShortAnswerStrategy] 단답형 질문에 답안 누락 (ID: 456)
 ```
-
----
 
 ## 5. 확장성 향상
 
@@ -423,8 +413,6 @@ export class QuestionRepositoryService {
   }
 }
 ```
-
----
 
 ## 6. 결론
 
