@@ -20,6 +20,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EA%B2%8C%EC%9E%84-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%ED%86%B5%ED%95%A9">성능 최적화: 게임 문제 조회 쿼리 통합</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/OOP-%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C%EC%9D%98-QuizService-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81">OOP 관점에서의 QuizService 리팩토링</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/Secrets-as-Code:-SOPS%EC%99%80-age%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EA%B4%80%EB%A6%AC-%EC%9E%90%EB%8F%99%ED%99%94">SOPS + age를 활용한 시크릿 관리 자동화</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%5BRAG%5D-%EB%AC%B8%EC%A0%9C-%ED%92%88%EC%A7%88%EC%9D%84-%EB%86%92%EC%9D%B4%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%8B%9C%EB%8F%84%EB%93%A4">문제 품질을 높이기 위한 시도들</a></li>
   </ul>
 </details>
 
