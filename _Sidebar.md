@@ -44,6 +44,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-ETL-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%ED%98%84-%EB%8B%A8%EA%B3%84">ETL 파이프라인 구현 단계</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-%EA%B3%A0%ED%92%88%EC%A7%88-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%A0%84%EC%B2%98%EB%A6%AC-%EA%B3%BC%EC%A0%95">고품질 데이터를 위한 전처리 과정</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BBE%5D-%EC%B1%84%EC%A0%90-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98">채점 알고리즘</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%AC%B8%EC%A0%9C-%EC%8B%A0%EB%A2%B0%EC%84%B1%EC%9D%84-%EA%B2%80%EC%A6%9D%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95-%E2%80%90-RAGAS"> 문제 신뢰성을 검증하는 방법 - RAGAS</a></li>
   </ul>
 </details>
 
