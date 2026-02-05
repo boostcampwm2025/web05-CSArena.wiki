@@ -2,7 +2,6 @@
 <blockquote>
 <p>CS Battle Arena 프로젝트에서 AI 채점 시스템을 구현하며 겪은 기술적 도전과 해결 방법을 정리한 문서입니다.</p>
 </blockquote>
-> CS Battle Arena 프로젝트에서 AI 채점 시스템을 구현하며 겪은 기술적 도전과 해결 방법을 정리한 문서입니다.
 
 ## 목차
 
