@@ -1,5 +1,5 @@
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/3bd9654e-87d2-4a23-9ba6-436b6b3423d2" />
+<img width="2752" height="1536" alt="AI Drawing from Miricanvas" src="https://github.com/user-attachments/assets/d0ed53ed-6494-4d74-b387-816bf710eccd" />
 
 <div align="center">
 
