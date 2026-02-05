@@ -5,12 +5,12 @@
 
 ## 목차
 
-1. [[개요](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#%EA%B0%9C%EC%9A%94)](#개요)
-2. [[문제점 및 해결 과정](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#%EB%AC%B8%EC%A0%9C%EC%A0%90-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)](#문제점-및-해결-과정)
-3. [[Structured Output 도입](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#structured-output-%EB%8F%84%EC%9E%85)](#structured-output-도입)
-4. [[프롬프트 인젝션 방어](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8-%EC%9D%B8%EC%A0%9D%EC%85%98-%EB%B0%A9%EC%96%B4)](#프롬프트-인젝션-방어)
-5. [[AI 응답 검증 로직](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#ai-%EC%9D%91%EB%8B%B5-%EA%B2%80%EC%A6%9D-%EB%A1%9C%EC%A7%81)](#ai-응답-검증-로직)
-6. [[결론 및 교훈](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#%EA%B2%B0%EB%A1%A0-%EB%B0%8F-%EA%B5%90%ED%9B%88)](#결론-및-교훈)
+1. [[개요](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#%EA%B0%9C%EC%9A%94)] (#개요)
+2. [[문제점 및 해결 과정](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#%EB%AC%B8%EC%A0%9C%EC%A0%90-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)] (#문제점-및-해결-과정)
+3. [[Structured Output 도입](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#structured-output-%EB%8F%84%EC%9E%85)] (#structured-output-도입)
+4. [[프롬프트 인젝션 방어](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8-%EC%9D%B8%EC%A0%9D%EC%85%98-%EB%B0%A9%EC%96%B4)] (#프롬프트-인젝션-방어)
+5. [[AI 응답 검증 로직](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#ai-%EC%9D%91%EB%8B%B5-%EA%B2%80%EC%A6%9D-%EB%A1%9C%EC%A7%81)] (#ai-응답-검증-로직)
+6. [[결론 및 교훈](https://claude.ai/chat/e78222dd-7d7f-4eab-9573-6f5ede5ce372#%EA%B2%B0%EB%A1%A0-%EB%B0%8F-%EA%B5%90%ED%9B%88)] (#결론-및-교훈)
 
 ---
 
