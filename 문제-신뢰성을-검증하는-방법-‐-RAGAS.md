@@ -41,7 +41,7 @@ LLM이 사전에 수집된 공식 문서와 교재를 기반으로 문제를 생
 
 <br/><br/>
 
-## ## 품질 평가 도구 선정: DeepEval vs RAGAS
+## 품질 평가 도구 선정: DeepEval vs RAGAS
 
 RAG 파이프라인의 성능을 측정하기 위해 가장 대표적인 오픈소스 프레임워크인 **DeepEval**과 **RAGAS**를 심도 있게 비교했다.
 
