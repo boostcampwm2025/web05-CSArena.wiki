@@ -33,6 +33,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%8F%99%EA%B8%B0-%EC%88%9C%EC%B0%A8-%EC%B2%98%EB%A6%AC-%E2%86%92-%EB%B9%84%EB%8F%99%EA%B8%B0-%EB%B3%91%EB%A0%AC-%EC%B2%98%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94">동기 순차 처리 -> 비동기 병렬 처리 최적화</a>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EA%B2%8C%EC%9E%84-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%ED%86%B5%ED%95%A9">게임 문제 조회 쿼리 통합</a>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%A7%A4%EC%B9%98%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%BF%BC%EB%A6%AC-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EB%8F%84%EC%9E%85-%EB%B0%8F-%EC%BF%BC%EB%A6%AC-%EB%B3%80%EA%B2%BD">매치히스토리 인덱스 도입 및 쿼리 변경</a>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%ED%94%84%EB%A1%9C%ED%95%84(%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">프로필(마이페이지) 성능 최적화</a>
    </ul>
 </details>
 
