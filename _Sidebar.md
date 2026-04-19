@@ -10,6 +10,19 @@
 </details>
 
 <details open>
+   <summary><h1>⚡️ 성능최적화</h1></summary>
+   <ul>
+   <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%A6%AC%EB%8D%94%EB%B3%B4%EB%93%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">리더보드 성능 최적화</a>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%8F%99%EA%B8%B0-%EC%88%9C%EC%B0%A8-%EC%B2%98%EB%A6%AC-%E2%86%92-%EB%B9%84%EB%8F%99%EA%B8%B0-%EB%B3%91%EB%A0%AC-%EC%B2%98%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94">동기 순차 처리 -> 비동기 병렬 처리 최적화</a>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EA%B2%8C%EC%9E%84-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%ED%86%B5%ED%95%A9">게임 문제 조회 쿼리 통합</a>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%A7%A4%EC%B9%98%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%BF%BC%EB%A6%AC-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EB%8F%84%EC%9E%85-%EB%B0%8F-%EC%BF%BC%EB%A6%AC-%EB%B3%80%EA%B2%BD">매치히스토리 인덱스 도입 및 쿼리 변경</a>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%ED%94%84%EB%A1%9C%ED%95%84(%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">프로필(마이페이지) 성능 최적화</a>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/LLM-API-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%EB%B0%8F-%EC%9E%AC%EC%8B%9C%EB%8F%84-%EC%A0%81%EC%9A%A9">LLM API 타임아웃 및 재시도 적용</a>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">OAuth 로그인 성능 최적화</a>
+   </ul>
+</details>
+
+<details open>
   <summary><h1>⚖️ 문제 해결</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5B%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D%5D-PDF-Loader-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0">PDF Loader 비교 및 선택 이유</a></li>
@@ -24,19 +37,6 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%82%B4-%EC%88%9C%EC%9C%84-%EA%B5%AC%ED%95%98%EA%B8%B0-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94">내 순위 구하기 쿼리 최적화</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/Top-100-%EB%A6%AC%EB%8D%94%EB%B3%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C-%EC%B5%9C%EC%A0%81%ED%99%94">Top 100 리더보드 조회 최적화</a></li>
   </ul>
-</details>
-
-<details open>
-   <summary><h1>⚡️ 성능최적화</h1></summary>
-   <ul>
-   <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%A6%AC%EB%8D%94%EB%B3%B4%EB%93%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">리더보드 성능 최적화</a>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%8F%99%EA%B8%B0-%EC%88%9C%EC%B0%A8-%EC%B2%98%EB%A6%AC-%E2%86%92-%EB%B9%84%EB%8F%99%EA%B8%B0-%EB%B3%91%EB%A0%AC-%EC%B2%98%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94">동기 순차 처리 -> 비동기 병렬 처리 최적화</a>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94:-%EA%B2%8C%EC%9E%84-%EB%AC%B8%EC%A0%9C-%EC%A1%B0%ED%9A%8C-%EC%BF%BC%EB%A6%AC-%ED%86%B5%ED%95%A9">게임 문제 조회 쿼리 통합</a>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%A7%A4%EC%B9%98%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%BF%BC%EB%A6%AC-%EC%9D%B8%EB%8D%B1%EC%8A%A4-%EB%8F%84%EC%9E%85-%EB%B0%8F-%EC%BF%BC%EB%A6%AC-%EB%B3%80%EA%B2%BD">매치히스토리 인덱스 도입 및 쿼리 변경</a>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%ED%94%84%EB%A1%9C%ED%95%84(%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">프로필(마이페이지) 성능 최적화</a>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/LLM-API-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%EB%B0%8F-%EC%9E%AC%EC%8B%9C%EB%8F%84-%EC%A0%81%EC%9A%A9">LLM API 타임아웃 및 재시도 적용</a>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">OAuth 로그인 성능 최적화</a>
-   </ul>
 </details>
 
 <details open>
