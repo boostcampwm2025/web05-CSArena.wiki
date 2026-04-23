@@ -1,3 +1,5 @@
+# BullMQ 기반 게임 타이머·퍼시스턴스 내결함성 강화
+
 ## 배경
 
 Redis 어댑터와 GameCommandBus(Pub/Sub) 도입으로 Socket.IO 이벤트와 게임 커맨드가 다중 인스턴스에서 라우팅되도록 개선됐다. 그러나 두 가지 핵심 컴포넌트가 여전히 단일 노드에 묶여 있었다.
@@ -139,12 +141,65 @@ BullMQ 워커(`MatchPersistenceWorker`)는 payload의 스냅샷으로 트랜잭�
 
 ```typescript
 {
+  jobId: `save-match:${snapshot.roomId}`, // deterministic jobId로 중복 큐잉 방지
   attempts: 5,
   backoff: { type: 'exponential', delay: 1000 }, // 1s → 2s → 4s → 8s → 16s
   removeOnComplete: true,
   removeOnFail: false,  // 최종 실패 job은 Redis에 보존 (수동 확인 가능)
 }
 ```
+
+---
+
+### Match 저장 DB 멱등성 (INSERT ON CONFLICT DO NOTHING)
+
+**배경:**
+
+BullMQ는 at-least-once 전달을 보장한다. 즉, 워커가 `executeTransaction()`으로 DB 커밋을 완료한 뒤 BullMQ에 완료 신호(ACK)를 보내기 전에 프로세스가 재시작되면, 해당 job을 다시 처리하게 된다. 이 경우 `insertMatch()`가 중복 실행되어 ELO가 두 번 계산된다.
+
+`jobId: save-match:{roomId}` 설정으로 동일 roomId에 대한 중복 job 큐잉은 막을 수 있지만, **이미 처리 중(active)인 job의 재처리**는 jobId로 막을 수 없다.
+
+**해결:**
+
+`Match` 테이블에 `room_id VARCHAR(100) UNIQUE` 컬럼을 추가하고, `insertMatch()`에 `INSERT ... ON CONFLICT DO NOTHING`을 적용했다.
+
+```sql
+-- 스키마 변경
+ALTER TABLE matches ADD COLUMN room_id VARCHAR(100) NOT NULL UNIQUE;
+```
+
+```typescript
+// insertMatch() 변경 후
+const result = await manager
+  .createQueryBuilder()
+  .insert()
+  .into(Match)
+  .values({ roomId: snapshot.roomId, ... })
+  .orIgnore()                // ON CONFLICT DO NOTHING
+  .returning('id')
+  .execute();
+
+const generated = result.generatedMaps[0];
+
+if (!generated) {
+  return null; // 이미 저장된 매치 → 이하 INSERT 전체 skip
+}
+```
+
+**처리 흐름:**
+
+```
+BullMQ 워커 재처리
+       ↓
+insertMatch() 실행
+       ↓
+generatedMaps 비어있음? ──Yes──▶ null 반환 → Round/ELO 계산 skip (멱등)
+       │No
+       ▼
+정상 삽입 → Round, RoundAnswer, ELO 계산 진행
+```
+
+`executeTransaction()`이 `matchId === null`을 받으면 경고 로그 후 즉시 반환한다. ELO 재계산이 없으므로 중복 레이팅 변동이 발생하지 않는다.
 
 ## 트레이드오프
 
