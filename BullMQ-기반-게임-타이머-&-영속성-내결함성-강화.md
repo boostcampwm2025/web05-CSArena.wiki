@@ -10,7 +10,6 @@ Redis 어댑터와 GameCommandBus(Pub/Sub) 도입으로 Socket.IO 이벤트와 �
 **`MatchPersistenceService` (in-process 재시도)**
 - 매치 결과 DB 저장이 실패하면 최대 5회 지수 백오프로 재시도하는 구조
 - 재시도 도중 노드가 재시작되면 상태가 사라져 데이터 유실
-- 실제로 코드에 `데이터 유실 가능성 있음` 주석이 남아 있던 상태
 
 ## 적용 내용
 
