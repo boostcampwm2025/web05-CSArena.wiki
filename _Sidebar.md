@@ -37,6 +37,8 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%5BRAG%5D-%EB%AC%B8%EC%A0%9C-%ED%92%88%EC%A7%88%EC%9D%84-%EB%86%92%EC%9D%B4%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%8B%9C%EB%8F%84%EB%93%A4">문제 품질을 높이기 위한 시도들</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%82%B4-%EC%88%9C%EC%9C%84-%EA%B5%AC%ED%95%98%EA%B8%B0-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94">내 순위 구하기 쿼리 최적화</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/Top-100-%EB%A6%AC%EB%8D%94%EB%B3%B4%EB%93%9C-%EC%A1%B0%ED%9A%8C-%EC%B5%9C%EC%A0%81%ED%99%94">Top 100 리더보드 조회 최적화</a></li>
+<li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/WebSocket-%EC%88%98%ED%8F%89-%ED%99%95%EC%9E%A5-%E2%80%94-Redis-%EA%B8%B0%EB%B0%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">WebSocket 수평 확장 — Redis 기반 아키텍처
+</a></li>
   </ul>
 </details>
 
