@@ -1,4 +1,3 @@
-# WebSocket 수평 확장 — Redis 기반 아키텍처
  
 > CSArena 실시간 1:1 퀴즈 대전 서버의 수평 확장(Scale-Out). 매칭 큐·WebSocket 이벤트 전달·크로스 인스턴스 커맨드 라우팅을 Redis로 외부화.
  
