@@ -246,13 +246,6 @@ Player2 → backend-2 (WebSocket 접속)
 | node-redis + ioredis 병행 | 용도별 최적 라이브러리 | 커넥션 수 증가 (인스턴스당 3개), 번들 크기 |
  
 ---
-
-### PR 이력
- 
-- `refactor/#272` — Issue #1: 매치메이킹 세션/큐 Redis 이관
-- `feat/#273` — Issue #2: Socket.IO Adapter + GameCommandBus
-- `feat/#274` — Issue #3: 멀티 인스턴스 배포 인프라 + E2E
----
  
 ## 후속 과제
  
