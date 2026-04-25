@@ -19,7 +19,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%ED%94%84%EB%A1%9C%ED%95%84(%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">프로필(마이페이지) 성능 최적화</a>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/LLM-API-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%EB%B0%8F-%EC%9E%AC%EC%8B%9C%EB%8F%84-%EC%A0%81%EC%9A%A9">LLM API 타임아웃 및 재시도 적용</a>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94">OAuth 로그인 성능 최적화</a>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/BullMQ-%EA%B8%B0%EB%B0%98-%EA%B2%8C%EC%9E%84-%ED%83%80%EC%9D%B4%EB%A8%B8-&-%ED%8D%BC%EC%8B%9C%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%82%B4%EA%B2%B0%ED%95%A8%EC%84%B1-%EA%B0%95%ED%99%94">BullMQ 기반 개선</a>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/BullMQ-%EA%B8%B0%EB%B0%98-%EA%B2%8C%EC%9E%84-%ED%83%80%EC%9D%B4%EB%A8%B8-&-%EC%98%81%EC%86%8D%EC%84%B1-%EB%82%B4%EA%B2%B0%ED%95%A8%EC%84%B1-%EA%B0%95%ED%99%94">BullMQ 기반 개선</a>
    </ul>
 </details>
 
