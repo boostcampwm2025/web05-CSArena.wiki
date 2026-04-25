@@ -10,6 +10,7 @@ Redis 어댑터와 GameCommandBus(Pub/Sub) 도입으로 Socket.IO 이벤트와 �
 **`MatchPersistenceService` (in-process 재시도)**
 - 매치 결과 DB 저장이 실패하면 최대 5회 지수 백오프로 재시도하는 구조
 - 재시도 도중 노드가 재시작되면 상태가 사라져 데이터 유실
+- 실제로 코드에 `데이터 유실 가능성 있음` 주석이 남아 있던 상태
 
 ## 적용 내용
 
@@ -161,9 +162,15 @@ BullMQ는 at-least-once 전달을 보장한다. 즉, 워커가 `executeTransacti
 `Match` 테이블에 `room_id VARCHAR(100) UNIQUE` 컬럼을 추가하고, `insertMatch()`에 `INSERT ... ON CONFLICT DO NOTHING`을 적용했다.
 
 ```sql
--- 스키마 변경
-ALTER TABLE matches ADD COLUMN room_id VARCHAR(100) NOT NULL UNIQUE;
+-- 스키마 변경 (nullable: 싱글플레이·시드는 roomId 없음)
+ALTER TABLE matches ADD COLUMN room_id VARCHAR(100) UNIQUE;
 ```
+
+**`roomId`를 nullable로 설계한 이유:**
+
+`room_id`는 멀티플레이 BullMQ 재시도 경로의 멱등성 키다. 싱글플레이(`single-play.service.ts`)와 시드(`problem-bank-seed.service.ts`)는 재시도 큐를 사용하지 않으므로 `room_id`가 불필요하다. `NOT NULL`로 선언하면 이 두 경로에서 DB 제약 위반이 발생한다.
+
+PostgreSQL의 UNIQUE 제약은 NULL 값을 다수 허용하므로(`NULL ≠ NULL`), nullable로 설정해도 멀티플레이 매치 간 중복 방지 동작에 영향이 없다.
 
 ```typescript
 // insertMatch() 변경 후
