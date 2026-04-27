@@ -3,10 +3,8 @@
 > Issue #286. 11번 정상상태 검증에서 다루지 못한 **"어디서부터 깨지는가"** 데이터 확보.
 > 환경 3종 × 룸 수 4단계 매트릭스로 글로벌 틱 + emit fan-out + 이벤트 루프 한계점 탐색.
 
-- 측정일: 2026-04-26
 - 호스트 환경: **MacBook Pro M3 Pro 18GB · macOS 25 (Darwin) · Docker Desktop 24.0.7 (desktop-linux 컨텍스트)**
 - 부하 도구: k6 v1.6.x
-- 선행 측정: [11-multi-instance-benchmark.md](./11-multi-instance-benchmark.md) (50 VU steady state)
 
 ## 목표
 
