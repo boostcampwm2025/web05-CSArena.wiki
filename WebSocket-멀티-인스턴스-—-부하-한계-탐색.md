@@ -80,7 +80,7 @@ connect → CONNECT(/ws,token) → connect:completed → match:enqueue
 
 특이점:
 - 200 룸 ELU 0.961, 500 룸 ELU 0.89 — **500 룸이 *낮은* 이유**는 200 룸 측정 중 매칭 큐 압박으로 발생한 일시 스파이크가 max를 끌어올린 반면, 500 룸은 정상상태 평균이 더 높지만(p95 0.81) 스파이크는 동일 수준에서 클램프된 것으로 추정. **p95 비교(0.71 vs 0.81)** 가 실제 부하를 더 정확히 반영.
-- enqueue→match max가 200/500 룸에서 11~27초로 큰 outlier — 매칭 큐 압박 시 폴링 fallback이 발동된 흔적. p95는 200~600ms로 양호.
+- enqueue→match max가 200/500 룸에서 11 ~ 27초로 큰 outlier — 매칭 큐 압박 시 폴링 fallback이 발동된 흔적. p95는 200~600ms로 양호.
 
 ### 3. 환경별 상세 — cpus:1 mem:1g
 
