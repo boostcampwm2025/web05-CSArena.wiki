@@ -55,6 +55,13 @@
 </details>
 
 <details open>
+  <summary><h1>🚀 배포</h1></summary>
+  <ul>
+    <li></li>
+  </ul>
+</details>
+
+<details open>
   <summary><h1>🧠 핵심 기능 및 구현</h1></summary>
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSBattleArena/wiki/%5BRAG%5D-RAG-%EA%B8%B0%EB%B0%98-%EB%AC%B8%EC%A0%9C-%EC%B6%9C%EC%A0%9C-%EC%B1%84%EC%A0%90-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84">RAG 기반 문제 출제 채점 기능 설계</a></li>
