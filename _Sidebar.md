@@ -57,7 +57,7 @@
 <details open>
   <summary><h1>🚀 배포</h1></summary>
   <ul>
-    <li></li>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/AWS-ECS-%EB%B0%B0%ED%8F%AC">AWS ECS 배포</a></li>
   </ul>
 </details>
 
