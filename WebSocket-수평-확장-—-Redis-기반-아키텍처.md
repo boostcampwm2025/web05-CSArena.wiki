@@ -227,6 +227,23 @@ Player2 → backend-2 (WebSocket 접속)
 | RedisMatchQueue Lua 원자성 | 13/13 pass (100회 race 스트레스 0실패) |
 | GameCommandBus Pub/Sub RPC | 8/8 pass (RTT ~6ms) |
 | E2E (2 backend + nginx) | 크로스 인스턴스 매칭·이벤트 전달 모두 성사 |
+### 부하 한계 (k6 측정)
+
+  기능 검증을 넘어 실제 부하에서 어디까지 견디는지 측정. 환경 3종 × 룸 수 4단계 = 12회.
+
+  | 환경 | ELU 한계 도달 룸 수 | 1차 병목 |
+  |---|---|---|
+  | 호스트 무제한 (M3 Pro 18GB) | 200 (ELU 0.96) | 이벤트 루프 |
+  | cpus:1 mem:1g 제약 | 100 (ELU 0.88) | 이벤트 루프 |
+  | cpus:2 mem:2g 제약 | 500 (ELU 1.00) | 이벤트 루프 |
+
+  핵심 발견:
+  - **cpus:1 → cpus:2 두 배 자원에서 한계 룸 수가 5배 이동** (superlinear). Node 단일 스레드 통념과 반대로, 두 번째 코어가 V8 GC + libuv worker pool을 분리 수용해 메인 이벤트
+  루프가 사용자 코드에 집중 가능해진 효과로 해석.
+  - **Redis는 12회 측정 전체에서 client_count 21 / 메모리 < 5 MiB로 일관**. 매칭 큐 + Adapter Pub/Sub + CommandBus 합산 부하가 Redis 헤드룸 매우 큼 → 본 아키텍처의 Redis 외부화
+   결정이 사후 검증.
+  - **submit_ack p95는 모든 부하 구간에서 14ms 이하** — 답안 제출 같은 *단발* 처리는 부하 무관, 글로벌 틱(룸 수 비례 작업)이 1차 병목임을 분리 검증.
+
  
 ### 인프라
  
@@ -245,11 +262,16 @@ Player2 → backend-2 (WebSocket 접속)
 | node-redis + ioredis 병행 | 용도별 최적 라이브러리 | 커넥션 수 증가 (인스턴스당 3개), 번들 크기 |
  
 ---
- 
-## 후속 과제
- 
-1. **Redis HA** — 현재 단일 Redis는 SPOF. Sentinel(3노드) 또는 Cluster 도입
-2. **O(n²) Lua 큐 스캔 최적화** — 큐 크기 성장 시 Redis 이벤트 루프 점유
-3. **GameSession TTL + idle sweeper** — 인메모리 세션 누수 방어
-4. **userId 로깅 마스킹** — PII 관점, 전사 로깅 정책 필요
-5. **INSTANCE_ID 자동 할당** — 쿠버네티스 `POD_NAME` 활용
+
+  ## 후속 과제
+
+  1. **Redis HA** — 현재 단일 Redis는 SPOF. Sentinel(3노드) 또는 Cluster 도입
+  2. **O(n²) Lua 큐 스캔 최적화** — 큐 크기 성장 시 Redis 이벤트 루프 점유
+  3. ~~**GameSession TTL + idle sweeper** — 인메모리 세션 누수 방어~~ → **완료**
+  (PR #280, sweeper + catch 통합 + 메트릭)
+  4. **userId 로깅 마스킹** — PII 관점, 전사 로깅 정책 필요
+  5. **INSTANCE_ID 자동 할당** — 쿠버네티스 `POD_NAME` 활용
+  6. **클라우드 환경 부하 측정** — 본 한계 측정은 로컬 단일 호스트라 macOS
+  스케줄러·다른 프로세스 영향 격리 불완전. EC2 등에서 분리 검증 필요
+  7. **글로벌 틱 비용 직접 격리** — 12번에서 ELU가 1차 병목으로 추정됐지만,
+  `tickRooms.size`만 변화시키며 emit 없이 순회 비용만 측정해 직접 검증
