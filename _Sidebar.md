@@ -59,6 +59,9 @@
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/AWS-ECS-%EB%B0%B0%ED%8F%AC">AWS ECS 배포</a></li>
   </ul>
+ <ul>
+    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%B6%80%ED%95%98-%ED%95%9C%EA%B3%84-%EC%B8%A1%EC%A0%95-%E2%80%94-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-(Fargate)">AWS Fargate 부하 테스트</a></li>
+  </ul>
 </details>
 
 <details open>
