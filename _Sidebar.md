@@ -60,7 +60,7 @@
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/AWS-ECS-%EB%B0%B0%ED%8F%AC">AWS ECS 배포</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/AWS-ECS---GitHub-Actions-CI-CD-%EA%B5%AC%EC%B6%95">ECS + GitHub Actions CI/CD</a></li>
     <li>
-    <a href="수평-확장(Scale‐out)-엔지니어링-URL">수평 확장(Scale-out) 엔지니어링</a>
+    <a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EC%88%98%ED%8F%89-%ED%99%95%EC%9E%A5(Scale%E2%80%90out)-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81">수평 확장(Scale-out) 엔지니어링</a>
       <ul>
         <li><a href="">다중 인스턴스 아키텍처</a></li>
         <li><a href="">Auto Scaling 구성 및 근거</a></li>
