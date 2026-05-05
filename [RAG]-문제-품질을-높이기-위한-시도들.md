@@ -109,7 +109,9 @@ Vector 검색 결과 (Top-10)
     ↓
 Reranker: 각 청크의 실제 관련성 점수 계산
     ↓
-관련성 높은 청크만 선별 (Top-5)
+인용된(cited) 청크만 유지 (가변 개수, `retrieve_chunks_with_reranker`)
+    ↓
+인용 청크 수에 따라 다음 단계 문제 개수 결정 (`get_question_count(len(filtered_chunks))`)
 ```
 
 <br/>

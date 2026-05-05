@@ -88,8 +88,8 @@ RAGAS는 전체 품질 점수뿐만 아니라, **검색 정밀도**와 **생성 
 
 ### 문제 생성 품질 평가에 사용된 지표
 
-- **Context Precision / Recall**: 청크 검색 품질 평가용
-- **Faithfulness / Answer Relevancy**: 문제 생성 품질 평가용
+- **Faithfulness / Answer Relevancy**: 문제 생성 품질 평가용 (실제 운영에 적용)
+- **Context Precision / Recall**: 검색 품질 지표로 검토되었으나, 현재 운영 파이프라인(`packages/rag/evaluator.py`)에서는 Faithfulness + Answer Relevancy 두 지표만 계산합니다.
 
 우리 파이프라인에서 Retriever는 이미 **HyDE + Reranker**로 최적화되어 있다. 검증이 필요한 건 **생성된 문제와 해설의 품질**이다.
 

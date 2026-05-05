@@ -65,7 +65,7 @@ RoundTimerWorker.process()
 로컬에 게임 세션 있음? ──Yes──▶ handleTimerExpired(roomId, phase) 직접 실행
        │No
        ▼
-GameCommandBus.forward('phase_timeout', roomId, phase)
+commandBus.forward({ type: 'phase_timeout', roomId, userId: '', payload: { phase } })
        ↓
 모든 인스턴스 수신 → 세션 보유 인스턴스만 처리
 ```

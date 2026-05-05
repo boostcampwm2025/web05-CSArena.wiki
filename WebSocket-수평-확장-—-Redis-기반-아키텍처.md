@@ -19,6 +19,8 @@
 ## 한 줄 요약
  
 sticky session 없이 nginx 라운드로빈으로 트래픽을 분산하면서도, **Redis(매칭 큐) + Socket.IO Redis Adapter(이벤트 브로드캐스트) + GameCommandBus(Pub/Sub RPC)** 세 겹으로 인스턴스 간 상태를 조율한다.
+
+> 📍 본 문서의 nginx 구성(`docker-compose-multi.yml` + `nginx-multi.conf`)은 로컬 다중 인스턴스 검증용이며, 운영 환경에서는 AWS ALB가 같은 역할을 한다.
  
 ---
  
@@ -270,7 +272,8 @@ Player2 → backend-2 (WebSocket 접속)
   3. ~~**GameSession TTL + idle sweeper** — 인메모리 세션 누수 방어~~ → **완료**
   (PR #280, sweeper + catch 통합 + 메트릭)
   4. **userId 로깅 마스킹** — PII 관점, 전사 로깅 정책 필요
-  5. **INSTANCE_ID 자동 할당** — 쿠버네티스 `POD_NAME` 활용
+  5. **INSTANCE_ID 자동 할당** — ECS Task Metadata Endpoint(TaskARN, ContainerID) 활용
+     (현재 운영 인프라가 ECS Fargate이므로 K8s `POD_NAME` 대신 ECS 메타데이터 사용)
   6. **클라우드 환경 부하 측정** — 본 한계 측정은 로컬 단일 호스트라 macOS
   스케줄러·다른 프로세스 영향 격리 불완전. EC2 등에서 분리 검증 필요
   7. **글로벌 틱 비용 직접 격리** — 12번에서 ELU가 1차 병목으로 추정됐지만,

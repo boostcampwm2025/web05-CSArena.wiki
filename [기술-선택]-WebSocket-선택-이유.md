@@ -167,7 +167,7 @@ SSE는 단방향이므로 클라이언트→서버 메시지마다 별도 HTTP �
 WebSocket은 양방향 저지연 통신으로 서버 타이머를 클라이언트에 실시간으로 전송할 수 있으며, 필요 시 클라이언트의 시간 보정 요청도 즉시 처리할 수 있습니다.
 
 ```typescript
-// 구현 예시 (match.gateway.ts:79-101)
+// 구현 예시 (matchmaking.gateway.ts:79-101)
 setImmediate(() => {
   this.server.in([player1Session.socketId, player2Session.socketId])
     .socketsJoin(match.roomId);
@@ -217,24 +217,24 @@ NestJS는 WebSocket을 일급 시민(First-class Citizen)으로 지원합니다:
 
 **간결한 구현**
 ```typescript
-// match.gateway.ts:15-16
+// matchmaking.gateway.ts
 @WebSocketGateway({ namespace: '/ws', cors: true })
-export class MatchGateway implements OnGatewayConnection, OnGatewayDisconnect {
+export class MatchmakingGateway implements OnGatewayConnection, OnGatewayDisconnect {
   @WebSocketServer()
   server: Server;
 
-  // 연결 처리 (match.gateway.ts:25-39)
+  // 연결 처리 (matchmaking.gateway.ts:25-39)
   handleConnection(client: Socket): void {
     // 자동으로 호출됨
   }
 
-  // 메시지 처리 (match.gateway.ts:41-109)
+  // 메시지 처리 (matchmaking.gateway.ts:41-109)
   @SubscribeMessage('match:enqueue')
   handleMatchEnqueue(@ConnectedSocket() client: Socket) {
     // 데코레이터 기반 간결한 구현
   }
 
-  // 연결 해제 처리 (match.gateway.ts:136-147)
+  // 연결 해제 처리 (matchmaking.gateway.ts:136-147)
   handleDisconnect(client: Socket): void {
     // 자동 정리
   }
@@ -273,7 +273,7 @@ export class MatchGateway implements OnGatewayConnection, OnGatewayDisconnect {
 **완화 방안**
 - Socket.IO 자동 재연결 기능 활용
 - 클라이언트 측 재연결 로직 구현
-- 서버 측 세션 복원 메커니즘 (match-session-manager.ts)
+- 서버 측 세션 복원 메커니즘 (matchmaking-session-manager.ts)
 
 ### 5.2 확장성 (동시 접속자 증가)
 

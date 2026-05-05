@@ -185,7 +185,7 @@ flowchart LR
 
 ```
 
-### 전략 1: 실시간 생성 + RAG 검증 방식
+### 전략 1: 실시간 생성 + RAG 검증 방식 (검토 후 미채택)
 
 LLM이 문제를 생성하고, RAG를 통해 모범 답안 생성 가능 여부를 검증하는 방식이다.
 
@@ -210,9 +210,9 @@ flowchart LR
 | 매번 새로운 문제 생성 가능 | LLM 호출 3회 (비용 증가) |
 | 문제 소진 걱정 없음 | 검증 실패 시 재생성 오버헤드 |
 
-### 전략 2: 문제은행 방식
+### 전략 2: 문제은행 방식 (✅ 최종 채택)
 
-사전에 대량의 문제를 생성해두고, 스케줄링을 통해 문제 풀을 관리하는 방식이다.
+사전에 대량의 문제를 생성해두고, 스케줄링을 통해 문제 풀을 관리하는 방식이다. 실제 운영은 ETL 파이프라인(`packages/rag/generate_questions_pipeline.py`)으로 사전에 문제 풀을 적재하고, 런타임은 DB 조회만 수행한다.
 
 ```mermaid
 flowchart TB
@@ -358,10 +358,12 @@ RAG 기반 문제 생성 및 채점 시스템의 핵심 기능을 검증하기 �
 
 | 항목 | 내용 |
 | --- | --- |
-| 모델 | Gemini 2.5 Flash |
-| SDK | @google/genai (Node.js) |
+| 모델 (프로토타입) | Gemini 2.5 Flash |
+| SDK (프로토타입) | @google/genai (Node.js) |
 | 실행 환경 | Node.js (CommonJS) |
 | 테스트 대상 | 문제 생성 (quiz.js), 채점 (grade.js) |
+
+> ⚠️ **운영 환경 차이**: 본 섹션은 초기 프로토타입 검증용으로 Gemini를 사용했지만, 실제 운영 백엔드는 **Naver Clova HCX-007**로 채점하며 Gemini는 ETL 후처리(`packages/rag/postprocessor.py`)에서만 사용합니다. (`packages/backend/src/quiz/clova/clova-client.service.ts` 참조)
 
 ## 1. 문제 생성 테스트 (quiz.js)
 

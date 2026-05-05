@@ -5,9 +5,11 @@
 | 특성 | 설명 |
 |------|------|
 | **실시간 통신** | Socket.IO 기반 WebSocket으로 실시간 게임 진행 |
-| **서버 구조** | 단일 서버 (추후 확장 가능성 있음) |
-| **인프라** | Redis 미사용 |
+| **서버 구조** | 다중 인스턴스 (AWS ECS Fargate, Auto Scaling) |
+| **인프라** | Redis 사용 (Socket.IO Redis Adapter, 매칭 큐, BullMQ) |
 | **인증 범위** | HTTP API + WebSocket 양쪽 모두 인증 필요 |
+
+> 검토 시점에는 단일 서버 + Redis 미사용을 전제로 JWT를 채택했고, 이후 다중 인스턴스 + Redis 인프라가 도입되었지만 JWT의 stateless 특성 덕분에 인증 레이어는 그대로 유지할 수 있었습니다.
 
 ### 1.2 비교 분석
 
@@ -116,7 +118,7 @@ sequenceDiagram
         GW->>DB: getUserById(userId)
         DB->>GW: User + Statistics
         GW->>GW: socket.data에 사용자 정보 저장
-        GW->>F: 연결 성공 + user:info 이벤트
+        GW->>F: connect:completed 이벤트
     else 무효한 토큰
         AS->>GW: null
         GW->>F: error 이벤트 + disconnect
@@ -206,15 +208,17 @@ graph TB
 | GET | `/api/auth/github/callback` | OAuth 콜백 처리 | X |
 | GET | `/api/auth/refresh` | 토큰 갱신 | Refresh Token (Cookie) |
 | GET | `/api/auth/logout` | 로그아웃 | X |
-| GET | `/api/auth/me` | 현재 사용자 정보 | Access Token |
+| GET | `/api/auth/dev-login` | 개발 환경 전용 로그인 (NODE_ENV=development) | X |
+
+> ℹ️ 사용자 정보 조회 (`/me` 등)는 별도 엔드포인트로 제공하지 않으며, OAuth 콜백 응답 URL fragment에 포함된 `user` JSON과 WebSocket `connect:completed` 이벤트의 페이로드로 대체합니다.
 
 ### 4.2 WebSocket 이벤트
 
 | 이벤트 | 방향 | 설명 |
 |--------|------|------|
 | `connect` | Client → Server | 연결 시 `auth.token` 필수 |
-| `user:info` | Server → Client | 연결 성공 시 사용자 정보 전송 |
-| `error` | Server → Client | 인증 실패 시 에러 메시지 |
+| `connect:completed` | Server → Client | 인증 성공 시 클라이언트에 알림 (페이로드 없음) |
+| `error` | Server → Client | 인증 실패 시 에러 메시지 (한국어 메시지: `인증이 필요합니다.` / `유효하지 않은 토큰입니다.`) |
 
 ---
 

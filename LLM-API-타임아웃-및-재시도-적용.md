@@ -48,10 +48,13 @@ for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
 - 네트워크 오류 (`TypeError: fetch failed`)
 - 타임아웃 (`DOMException: AbortError`)
 - Clova 서버 오류 (`5xx` → `throw new Error(...)`)
+- Clova 레이트 리밋 (`429` → 코드에서 정의한 `RateLimitError`로 throw, `Retry-After` 헤더의 값을 우선 적용)
 
 **재시도하지 않는 경우:**
-- `4xx` 응답 — 요청 자체가 잘못된 것이므로 재시도해도 결과가 달라지지 않음
+- `4xx` 응답 (단, **`429`는 위와 같이 재시도**)
 - 빈 응답 콘텐츠 — 동일하게 빈 응답이 반복될 가능성 높음
+
+> 💡 `RateLimitError`는 일반 백오프(500ms→1,000ms) 대신 `Retry-After` 헤더를 ms로 환산해 사용합니다. 단, `TIMEOUT_MS(=10s)`로 클램프되어 비정상적으로 큰 지연을 만들지 않도록 보호됩니다 (`parseRetryAfterMs`).
 
 ### 설정값
 

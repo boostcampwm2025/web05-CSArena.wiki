@@ -3,7 +3,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/47133066-2936-425e-9520-f805685614b3" />
 
 ```
-[UseProvider]
+[UserProvider]
 └─ [SceneProvider]
    └─ [App]
       ├─ scene = 'home'
@@ -73,14 +73,14 @@
 - `userData: { userId: string; nickname: string; tier: string; expPoint: number; } | null`: 현재 로그인된 사용자 정보
 
 ## 2️⃣ SceneProvider
-앱 전역에서 현재 화면(scene)을 단일 상태로 관리, `App`이 해당 값을 기준으로 `Home` / `Match`를 분기 렌더링, 하위 컴포넌트에서도 동일한 방식으로 화면 전환을 트리거.
+앱 전역에서 현재 화면(scene)을 단일 상태로 관리, `App`이 해당 값을 기준으로 6개의 최상위 화면을 분기 렌더링, 하위 컴포넌트에서도 동일한 방식으로 화면 전환을 트리거.
 
 ### Scope
 - Mounted at: `main.tsx` (`UserProvider` 아래, `App` 위)
 - Consumers: `useScene()`을 호출하는 모든 하위 컴포넌트 (화면 전환 버튼/로직이 있는 컴포넌트들)
 
 ### States
-- `scene: 'home' | 'match'`: 현재 앱이 보여줘야 할 최상위 화면
+- `scene: 'home' | 'match' | 'single-play' | 'problem-bank' | 'my-page' | 'leaderboard'`: 현재 앱이 보여줘야 할 최상위 화면
 
 ## 3️⃣ MatchProvider
 `scene='match'` 구간에서 매칭 진행 상태를 관리하고, 소켓 이벤트(`match:found`)를 수신해 상대 정보와 게임 진입 상태 전환을 하위 UI에 전달.
@@ -90,8 +90,8 @@
 - Consumers: `useMatch()`를 호출하는 `Match` 하위 컴포넌트들 (현재 매칭 상태 및 매칭된 상대 정보가 필요한 컴포넌트들)
 
 ### States
-- `matchState: 'matching' | 'inGame'`: 현재 매칭 중인지, 매칭 완료 후 게임 중인지에 대한 상태
-- `opponentInfo: { nickname: string; tier: string; expPoint: number; } | null`: 매칭된 상대 플레이어의 정보
+- `matchState: 'matching' | 'in-game' | 'match-end'`: 현재 매칭 중인지, 게임 진행 중인지, 매치 종료 상태인지
+- `opponentInfo: { nickname: string; profileImage: string | null; tier: string; tierPoint: number; expPoint: number; } | null`: 매칭된 상대 플레이어의 정보
 
 ## 4️⃣ RoundProvider
 `matchState='inGame'` 구간에서 라운드 진행(phase), 타이머(tick), 문제(question), 라운드 결과(score/solution)를 소켓 이벤트 기반으로 갱신하고, 하위 UI가 필요한 속성만 사용하도록 Context를 분리하여 제공.
@@ -115,8 +115,8 @@ RoundProvider는 4개의 Context로 상태를 분리하여 제공.
 - `remainedSec: number`: 남은 시간(sec)
 
 #### 3) QuestionCtx (`useQuestion`)
-현재 라운드 문제 데이터 제공
-- `question: { topic: string; difficulty: string; type: string; content: string } | null`: 현재 라운드에서 제공될 문제 데이터
+현재 라운드 문제 데이터 제공 (소켓 이벤트 `round:start` payload 그대로 사용)
+- `question: { category: string[]; difficulty: 'Easy' | 'Medium' | 'Hard'; point: number; content: { type: 'multiple'; question: string; option: string[]; } | { type: 'short'; question: string; } | { type: 'essay'; question: string; }; } | null`: 현재 라운드에서 제공될 문제 데이터
 
 #### 4) RoundScoreCtx (`useRoundScore`)
 라운드 종료 후 자신과 상대방의 결과/정답/해설 표시
@@ -124,7 +124,7 @@ RoundProvider는 4개의 Context로 상태를 분리하여 제공.
 - `opponentAnswer: string, opponentDelta: number, opponentTotal: number, opponentIsCorrect: boolean`: 상대방의 라운드 결과
 - `bestAnswer: string, explanation: string`: 이번 라운드의 모범 답안 및 해설
 
-## 4️⃣ SinglePlayProvider
+## 5️⃣ SinglePlayProvider
 `scene='single-play'` 구간에서 카테고리 선택(`preparing`), 문제 풀이(`playing`), 채점 결과(`result`)를 HTTP 요청/응답 기반으로 갱신하고 하위 UI가 필요한 속성만 사용하도록 Context를 분리하여 제공.
 
 ### Scope

@@ -160,11 +160,11 @@ docker push "$ECR:v1"
 
 ```bash
 # S3 버킷 생성
-aws s3 mb s3://csarena-frontend --region ap-northeast-2
+aws s3 mb s3://csarena-frontend-prod --region ap-northeast-2
 
 # 프론트엔드 빌드 및 업로드
 pnpm --filter @web05-boostcamp/frontend build
-aws s3 sync packages/frontend/dist/ s3://csarena-frontend --delete
+aws s3 sync packages/frontend/dist/ s3://csarena-frontend-prod --delete
 ```
 
 CloudFront 배포 생성 후 동작(Behaviors) 설정:
@@ -350,15 +350,16 @@ aws ecs wait services-stable \
 
 # 5. 프론트엔드 변경 시
 pnpm --filter @web05-boostcamp/frontend build
-aws s3 sync packages/frontend/dist/ s3://csarena-frontend --delete
+aws s3 sync packages/frontend/dist/ s3://csarena-frontend-prod --delete
 aws cloudfront create-invalidation \
   --distribution-id <DIST_ID> --paths "/*"
 ```
 
 Rolling update 동작: `minimumHealthyPercent: 100`, `maximumPercent: 200` 설정으로
 다운타임 없이 새 task가 올라온 뒤 구 task가 내려간다.
-단, 진행 중인 WebSocket 게임 세션은 구 task 종료 시 끊기므로 드레이닝 타임아웃을
-게임 최대 소요 시간(라운드 수 × 라운드 시간) 이상으로 설정한다.
+단, 진행 중인 WebSocket 게임 세션은 구 task 종료 시 끊기므로 ALB Target Group의
+`deregistration_delay.timeout_seconds`를 **300초**로 설정해 게임 최대 소요 시간 이상의
+드레이닝 타임아웃을 보장한다 (Auto-Scaling-구성 wiki와 동일 값).
 
 ### EC2 인프라 업데이트 시
 

@@ -16,9 +16,10 @@
 ### 2️⃣ 소켓 생성 및 연결
 - FE가 웹소켓 인스턴스를 생성하고 `socket.connect()` 호출
 - 연결이 성립되면 BE -> FE로 `connect` 이벤트 발생
+- BE는 `auth.token`으로 전달된 JWT를 검증한 뒤, 검증 통과 시 FE로 `connect:completed` 이벤트를 명시적으로 전송 (검증 실패 시 `error` + 즉시 disconnect)
 
 ### 3️⃣ 매칭 대기열 등록 요청
-- FE가 `socket.emit('match:enqueue')`로 매칭 대기열 삽입 요청 전송
+- FE는 `connect:completed` 수신 후 `socket.emit('match:enqueue')`로 매칭 대기열 삽입 요청 전송
 - 이 요청에는 유저 식별 정보, 매칭 옵션 등이 포함될 수 있음
 
 ### 4️⃣ 서버의 큐 삽입 및 ack 응답

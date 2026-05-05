@@ -25,7 +25,7 @@
 
 ## 시크릿 관리 솔루션 비교 분석
 
-우리 프로젝트 환경(**NestJS + TS + NCP**)을 기준으로 다양한 옵션을 검토했습니다.
+우리 프로젝트 환경(**NestJS + TS + NCP → 이후 AWS ECS Fargate로 전환**)을 기준으로 다양한 옵션을 검토했습니다.
 
 |**구분**|**SOPS + age**|**NCP Secret Manager**|**Doppler / Infisical**|**HashiCorp Vault**|
 |---|---|---|---|---|
@@ -55,27 +55,30 @@
 팀원은 전달받은 `age` 마스터 키를 로컬에 한 번만 세팅합니다. 평문 `.env`를 생성하지 않고 메모리에 주입하여 사용합니다.
 
 - **실행 명령어 (pnpm 기반):**
-    
-    JSON
-    
-    ```
+
+    `package.json`(현재):
+
+    ```json
     "scripts": {
-      "dev": "sops exec-env .env \"pnpm -r --parallel dev\""
+      "dev": "sops exec-env dev.env \"docker compose up -d && pnpm -r --parallel dev\"",
+      "dev:local": "docker compose up -d && pnpm -r --parallel dev"
     }
     ```
+
+    > 암호화 대상 파일명은 `.env`에서 `dev.env`로 변경되어 `.sops.yaml`의 `path_regex: .*\.env$`와 함께 매칭됩니다.
     
 - **이점:** 로컬 디스크에 비밀번호 평문이 남지 않으며, `pnpm dev` 명령어로 인프라(Docker)와 앱을 동시에 안전하게 구동합니다.
     
 
-### 배포 환경 (NCP / Production)
+### 배포 환경 (Production: AWS ECS Fargate)
 
-배포 서버(NCP)에는 `age` 개인키를 안전한 경로(`~/.config/sops/age/keys.txt`)에 위치시킵니다.
+운영 환경은 NCP에서 **AWS ECS Fargate**로 이전되었습니다. ECS Task에는 환경 변수를 ECS Task Definition + AWS Secrets Manager 통합으로 주입하지만, 부가 인프라(EC2의 Redis/Postgres/Prometheus, 로컬 개발)에는 여전히 SOPS + age로 암호화된 `.env`를 사용합니다.
 
-1. **CI/CD:** GitHub Actions가 암호화된 `.env`를 서버로 전송합니다.
-    
-2. **Decryption:** 서버 내 배포 스크립트에서 `sops -d -i .env`를 통해 복호화를 수행합니다.
-    
-3. **Deployment:** 복호화된 값을 Docker 컨테이너의 환경 변수로 주입하여 서비스를 가동합니다.
+1. **CI/CD:** `.github/workflows/ci-cd-main.yml`에서 ECR 이미지 빌드와 ECS 서비스 업데이트만 수행합니다. 평문 `.env`는 워크플로 안에서 다루지 않습니다.
+
+2. **EC2 인프라(Redis, Postgres 등):** EC2에 `age` 개인키를 `~/.config/sops/age/keys.txt`에 두고 `sops -d -i dev.env` 또는 `.env.ec2`를 복호화한 뒤 `docker compose --env-file`로 주입합니다.
+
+3. **로컬 개발:** `pnpm dev` (= `sops exec-env dev.env "..."`)가 평문을 디스크에 남기지 않고 메모리에서만 환경 변수를 주입합니다.
     
 
 ---
@@ -84,4 +87,4 @@
 
 - **개인키 관리:** `age`의 Secret Key(`AGE-SECRET-KEY-...`)는 절대 Git에 커밋하지 않으며, 보안이 보장되는 별도 채널을 통해 팀원에게 1회 공유합니다.
     
-- **파일 수정:** 암호화된 파일을 직접 수정하면 구조가 깨질 수 있습니다. 반드시 `sops .env` 명령어를 사용하여 복호화된 편집기 창에서 수정해야 합니다.
+- **파일 수정:** 암호화된 파일을 직접 수정하면 구조가 깨질 수 있습니다. 반드시 `sops dev.env` (또는 대상 `.env` 파일)를 통해 복호화된 편집기 창에서 수정해야 합니다.

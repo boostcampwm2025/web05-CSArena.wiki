@@ -114,23 +114,31 @@ graph TB
 ```
 quiz/
 ├── quiz.module.ts                    # 모듈 설정
-├── quiz.service.ts                   # Facade (~90줄)
+├── quiz.service.ts                   # Facade (~187줄)
 ├── quiz.types.ts                     # 타입 정의
-├── quiz.constants.ts                 # 상수 정의
+├── quiz.constants.ts                 # 상수 (SCORE_MAP, SPEED_BONUS, ESSAY_PARTIAL_THRESHOLD 등)
 │
 ├── services/
 │   ├── index.ts
-│   ├── question-repository.service.ts   # DB 조회/저장 (~195줄)
-│   ├── question-converter.service.ts    # 타입 변환 (~50줄)
-│   ├── grading.service.ts               # 채점 로직 (~200줄)
-│   └── score-calculator.service.ts      # 점수 계산 (~50줄)
+│   ├── question-repository.service.ts   # DB 조회/저장
+│   ├── question-converter.service.ts    # Entity → GameType 변환
+│   ├── grading.service.ts               # 채점 로직 (~293줄)
+│   └── score-calculator.service.ts      # 난이도별 점수 환산
 │
-└── strategies/
-    ├── index.ts
-    ├── question-type.strategy.ts        # Strategy 인터페이스
-    ├── multiple-choice.strategy.ts      # 객관식 전략
-    ├── short-answer.strategy.ts         # 단답형 전략
-    └── essay.strategy.ts                # 서술형 전략
+├── strategies/
+│   ├── index.ts
+│   ├── question-type.strategy.ts        # Strategy 인터페이스
+│   ├── multiple-choice.strategy.ts      # 객관식 전략
+│   ├── short-answer.strategy.ts         # 단답형 전략
+│   └── essay.strategy.ts                # 서술형 전략
+│
+├── clova/
+│   └── clova-client.service.ts          # Clova HCX-007 API 호출 (재시도/타임아웃)
+│
+├── seed/                                # 문제 시드 스크립트
+│
+└── utils/
+    └── prompt-sanitizer.ts              # 프롬프트 인젝션 방어용 입력 정제
 ```
 
 ### 2.3 클래스 다이어그램
@@ -196,10 +204,10 @@ classDiagram
 
 | 서비스 | 책임 | 코드 라인 |
 |--------|------|-----------|
-| `QuizService` | Facade - 외부 API 제공 | ~90줄 |
+| `QuizService` | Facade - 외부 API 제공 | ~187줄 |
 | `QuestionRepositoryService` | DB 조회/저장 | ~195줄 |
 | `QuestionConverterService` | Entity → GameType 변환 | ~50줄 |
-| `GradingService` | 채점 로직 (AI 연동) | ~200줄 |
+| `GradingService` | 채점 로직 (AI 연동) | ~293줄 |
 | `ScoreCalculatorService` | 점수 계산 | ~50줄 |
 
 **개선 효과:**

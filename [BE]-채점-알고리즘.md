@@ -32,7 +32,8 @@
   1️⃣ 객관식 (Multiple Choice)
 
   채점 방식: 로컬 정답 비교
-  - 처리 위치: QuizService.gradeMultipleChoice()
+  - 처리 위치: GradingService.gradeMultipleChoice() (`packages/backend/src/quiz/services/grading.service.ts`)
+  - 진입점: QuizService.gradeQuestion() → GradingService 위임
   - AI 사용 여부: ❌ (문자열 비교만 수행)
 
   const sanitizedAnswer = answer.trim().toUpperCase();
@@ -47,30 +48,33 @@
   ---
   2️⃣ 주관식 (Short Answer)
 
-  채점 방식: AI 기반 의미론적 평가
-  - 처리 위치: QuizService.gradeSubjectiveQuestion()
-  - AI 사용 여부: ✅ (Clova API)
+  채점 방식: AI 기반 의미론적 평가 → 정답 여부에 따라 0/10점으로 이진 처리
+  - 처리 위치: GradingService.gradeSubjectiveQuestion() (`packages/backend/src/quiz/services/grading.service.ts`)
+  - AI 사용 여부: ✅ (Clova HCX-007, `ClovaClientService`)
 
   // AI 프롬프트 예시
   "정답: 'Transmission Control Protocol'
   제출 답안: 'TCP Protocol'
   => AI 평가: 7/10점 (핵심은 맞지만 불완전)"
 
-  | AI 점수 | 의미                |
-  |-------|-------------------|
-  | 10점   | 완벽한 답변            |
-  | 7-9점  | 핵심은 맞지만 일부 누락/부정확 |
-  | 4-6점  | 부분적으로 맞음          |
-  | 1-3점  | 거의 틀림             |
-  | 0점    | 완전히 틀림            |
+  > ℹ️ 주관식은 AI가 0~10점을 산출하더라도 `validateScore()`(`grading.service.ts`)에서
+  > `isCorrect === true`이면 **10점**, 아니면 **0점**으로 강제 변환됩니다. 부분 점수는 서술형에만 적용됩니다.
+
+  | AI 점수(원본) | 정답 여부 | 최종 환산 | 설명 |
+  |--------|------|------|---|
+  | 10점 | ✅ | 10점 | 완벽한 답변 |
+  | 7-9점 | ✅ | 10점 | 핵심은 맞으나 표현 차이 (정답 인정) |
+  | 4-6점 | ❌ | 0점 | 부분 일치 (불인정) |
+  | 0-3점 | ❌ | 0점 | 의미 불일치 |
 
   ---
   3️⃣ 서술형 (Essay)
 
-  채점 방식: AI 기반 종합 평가
-  - 처리 위치: QuizService.gradeSubjectiveQuestion()
-  - AI 사용 여부: ✅ (Gemini API)
+  채점 방식: AI 기반 종합 평가 (부분 점수 인정)
+  - 처리 위치: GradingService.gradeSubjectiveQuestion() (`packages/backend/src/quiz/services/grading.service.ts`)
+  - AI 사용 여부: ✅ (Clova HCX-007, `ClovaClientService`)
   - 평가 기준: 정확성, 완성도, 논리성 종합 평가
+  - 부분 점수: AI 점수 ≥ `ESSAY_PARTIAL_THRESHOLD(=3)`인 경우만 유지, 그 미만은 0점 처리
 
   // AI는 다음을 고려하여 0~10점 부여
   // - 핵심 개념 포함 여부
@@ -237,20 +241,22 @@
   - Player 1: "Domain Name System" 제출 (1500ms)
   - Player 2: "Domain Name Service" 제출 (1200ms)
 
-  채점 과정:
+  채점 과정 (주관식은 0/10 이진 처리):
   Player 1:
-  1. AI 채점 → AI 점수: 10점 (완벽한 답변)
-  2. 난이도별 환산: (10/10) × 10 = 10점
-  3. 스피드 보너스: 없음 (두 번째 제출)
-  4. 최종 점수: 10점
+  1. AI 채점 → AI 점수: 10점, isCorrect=true
+  2. 환산 점수: 10점 (정답)
+  3. 난이도별 환산: (10/10) × 10 = 10점
+  4. 스피드 보너스: 없음 (두 번째 제출)
+  5. 최종 점수: 10점
 
   Player 2:
-  1. AI 채점 → AI 점수: 9점 (거의 맞지만 'Service'는 부정확)
-  2. 난이도별 환산: (9/10) × 10 = 9점
-  3. 스피드 보너스: +5점 (정답자 중 가장 빠름)
-  4. 최종 점수: 14점
+  1. AI 채점 → AI 점수: 9점, 그러나 'Service'는 의미 차이로 isCorrect=false 처리
+  2. 환산 점수: 0점 (`validateScore`가 주관식 오답을 0으로 강제)
+  3. 난이도별 환산: 0점
+  4. 스피드 보너스: 없음 (오답)
+  5. 최종 점수: 0점
 
-  결과: Player 2가 부분 점수를 받았지만 스피드 보너스로 역전!
+  결과: 주관식은 AI 점수가 7~9점이라도 isCorrect=false면 0점이 됩니다. 부분 점수는 서술형 전용입니다.
 
   ---
   예시 3: 서술형 - Hard 난이도
@@ -308,10 +314,12 @@
 
   주요 파일
 
-  - packages/backend/src/game/game.service.ts - 점수 계산 로직
-  - packages/backend/src/quiz/quiz.service.ts - AI 채점 로직
-  - packages/backend/src/quiz/quiz.constants.ts - 점수 상수 정의
-  - packages/backend/test/game.service.spec.ts - 채점 테스트
+  - packages/backend/src/game/round-progression.service.ts - 점수 계산 및 SPEED_BONUS 적용 로직
+  - packages/backend/src/quiz/services/grading.service.ts - 객관식/주관식/서술형 채점 분기 및 `validateScore`
+  - packages/backend/src/quiz/services/score-calculator.service.ts - 난이도별 만점 환산
+  - packages/backend/src/quiz/quiz.service.ts - QuizService Facade (GradingService에 위임)
+  - packages/backend/src/quiz/quiz.constants.ts - SCORE_MAP, SPEED_BONUS, ESSAY_PARTIAL_THRESHOLD 정의
+  - packages/backend/src/quiz/clova/clova-client.service.ts - Clova HCX-007 API 호출 클라이언트
 
   주요 상수
 

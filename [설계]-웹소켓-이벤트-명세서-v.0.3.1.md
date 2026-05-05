@@ -1,3 +1,13 @@
+# 📌 인증/연결
+
+## 1️⃣ `connect:completed` (S→C)
+JWT 검증 성공 후 클라이언트에 연결 완료를 알림
+
+### ✅ payload
+```
+(없음)
+```
+
 # 📌 매칭 (Matchmaking)
 
 ## 1️⃣ `match:enqueue` (C→S, ack)
@@ -32,9 +42,17 @@
 ### ✅ payload
 ```
 {
-  opponent: { nickname: string; tier: string; expPoint: number; };
+  opponent: {
+    nickname: string;
+    profileImage: string | null;
+    tier: string;
+    tierPoint: number;
+    exp_point: number;
+  };
 }
 ```
+
+> ⚠️ `UserInfo` 인터페이스 그대로를 페이로드로 보내고 있어 `exp_point` 필드명이 snake_case 입니다 (`packages/backend/src/user/interfaces/user.interface.ts`).
 
 # 📌 게임 진행 (라운드)
 
@@ -58,13 +76,14 @@
 {
   durationSec: number;
   question: {
-    category: string[], // string[0]: 대주제 string[1]: 소주제
-    difficulty: 'Easy' | 'Medium' | 'Hard',
-    content: 
-      | { type: 'multiple'; question: string; option: string[]; point: number; }
-      | { type: 'short'; question: string; point: number; }
-      | { type: 'essay'; question: string; point: number; };
-  }
+    category: string[]; // [0]: 대주제, [1]: 소주제
+    difficulty: 'Easy' | 'Medium' | 'Hard';
+    point: number;     // 문제 배점 (content와 동위 레벨)
+    content:
+      | { type: 'multiple'; question: string; option: string[]; }
+      | { type: 'short';    question: string; }
+      | { type: 'essay';    question: string; };
+  };
 }
 ```
 
@@ -127,6 +146,18 @@
 {
   isWin: boolean;
   finalScores: { my: number; opponent: number; };
+  tierPointChange: number;  // 매치 종료에 따른 티어 포인트 변동량(±)
+}
+```
+
+## 2️⃣ `opponent:disconnected` (S→C)
+상대 연결 끊김 (자신의 승리로 처리)
+
+### ✅ payload
+```
+{
+  winnerId: string;
+  reason: 'disconnect';
 }
 ```
 
@@ -138,9 +169,9 @@
 ### ✅ payload
 ```
 {
-  message: 
-      | 'Authentication required' // accessToken이 없는 경우
-      | 'Invalid token' // accessToken은 있지만 유효하지 않은 경우
+  message:
+      | '인증이 필요합니다.'   // accessToken이 없는 경우
+      | '유효하지 않은 토큰입니다.' // accessToken은 있지만 유효하지 않은 경우
 }
 ```
 
