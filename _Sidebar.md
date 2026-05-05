@@ -62,7 +62,7 @@
     <li>
     <a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EC%88%98%ED%8F%89-%ED%99%95%EC%9E%A5(Scale%E2%80%90out)-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81">수평 확장(Scale-out) 엔지니어링</a>
       <ul>
-        <li><a href="">다중 인스턴스 아키텍처</a></li>
+        <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%8B%A4%EC%A4%91-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">다중 인스턴스 아키텍처</a></li>
         <li><a href="">Auto Scaling 구성 및 근거</a></li>
         <li><a href="">다중 인스턴스 정합성 검증</a></li>
         <li><a href="">Scale-out 타이밍 & Scale-in 안전성</a></li>
