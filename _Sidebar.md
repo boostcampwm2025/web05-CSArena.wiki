@@ -59,17 +59,16 @@
   <ul>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/AWS-ECS-%EB%B0%B0%ED%8F%AC">AWS ECS 배포</a></li>
     <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/AWS-ECS---GitHub-Actions-CI-CD-%EA%B5%AC%EC%B6%95">ECS + GitHub Actions CI/CD</a></li>
-    <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%B6%80%ED%95%98-%ED%95%9C%EA%B3%84-%EC%B8%A1%EC%A0%95-%E2%80%94-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-(Fargate)">AWS Fargate 부하 테스트</a></li>
-      <li>
+    <li>
     <a href="수평-확장(Scale‐out)-엔지니어링-URL">수평 확장(Scale-out) 엔지니어링</a>
-    <ul>
-      <li><a href="">다중 인스턴스 아키텍처</a></li>
-      <li><a href="">Auto Scaling 구성 및 근거</a></li>
-      <li><a href="">다중 인스턴스 정합성 검증</a></li>
-      <li><a href="">Scale-out 타이밍 & Scale-in 안전성</a></li>
-      <li><a href="">Fargate 부하 한계 측정 (12회)</a></li>
-    </ul>
-  </li>
+      <ul>
+        <li><a href="">다중 인스턴스 아키텍처</a></li>
+        <li><a href="">Auto Scaling 구성 및 근거</a></li>
+        <li><a href="">다중 인스턴스 정합성 검증</a></li>
+        <li><a href="">Scale-out 타이밍 & Scale-in 안전성</a></li>
+        <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%B6%80%ED%95%98-%ED%95%9C%EA%B3%84-%EC%B8%A1%EC%A0%95-%E2%80%94-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-(Fargate)">Fargate 부하 한계 측정 (12회)</a></li>
+      </ul>
+    </li>
   </ul>
 </details>
 
