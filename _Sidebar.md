@@ -64,7 +64,7 @@
       <ul>
         <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%8B%A4%EC%A4%91-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">다중 인스턴스 아키텍처</a></li>
         <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/Auto-Scaling-%EA%B5%AC%EC%84%B1">Auto Scaling 구성 및 근거</a></li>
-        <li><a href="">다중 인스턴스 정합성 검증</a></li>
+        <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%8B%A4%EC%A4%91-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EC%A0%95%ED%95%A9%EC%84%B1-%EB%B6%84%EC%84%9D">다중 인스턴스 정합성 검증</a></li>
         <li><a href="">Scale-out 타이밍 & Scale-in 안전성</a></li>
         <li><a href="https://github.com/boostcampwm2025/web05-CSArena/wiki/%EB%B6%80%ED%95%98-%ED%95%9C%EA%B3%84-%EC%B8%A1%EC%A0%95-%E2%80%94-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-(Fargate)">Fargate 부하 한계 측정 (12회)</a></li>
       </ul>
