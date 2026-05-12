@@ -12,7 +12,7 @@
 [![Socket.io](https://img.shields.io/badge/Socket.io-010101?logo=socket.io&logoColor=white)](https://socket.io/)
 [![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)](https://www.langchain.com/)
 
-**[🚀 라이브 데모](https://cs-arena.site)** &nbsp; | &nbsp; **[📂 GitHub](https://github.com/boostcampwm2025/web05-CSBattleArena)**
+**[📂 GitHub](https://github.com/boostcampwm2025/web05-CSBattleArena)**
 
 </div>
 
